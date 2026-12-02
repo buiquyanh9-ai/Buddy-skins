@@ -1,0 +1,5 @@
+{
+  "prompt": "Use case stylized-concept. Create ONE transparent PNG wardrobe overlay, 1024x1024 square, for the supplied Buddy reference. Reference is alignment guide ONLY, DO NOT render the character, face, body, arms, feet, leaf or mannequin. Output only a highly detailed cute 3D soft jade-green neckerchief, variant 01 classic default, with a small elegant side knot and two short rounded fabric tails. Match the reference front-facing pose exactly. On normalized 512 canvas, scarf neck band runs x180 to365 y300 to328, knot at x320 y325, tails descend to y370. Preserve all empty space and exact placement, do not enlarge or center-crop the accessory. Soft studio light upper left, woven fabric detail, clean alpha, no background, no ground, no text, no other objects. Accessory-only layer intended to alpha composite onto reference unchanged.",
+  "source": "C:/Users/Gigabyte/.codex/generated_images/01a23630-f439-75d0-b246-fe2c6b2b70ac/exec-63bacaa5-098b-4062-beb0-b1ea4bc43750.png",
+  "mode": "built-in image_gen"
+}

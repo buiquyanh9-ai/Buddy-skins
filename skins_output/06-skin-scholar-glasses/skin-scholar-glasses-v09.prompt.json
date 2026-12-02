@@ -1,0 +1,8 @@
+{
+  "name": "skin-scholar-glasses-v09.png",
+  "variant": "dark teal round acetate glasses with a sage policy notebook clipped under raised left arm, brass corner caps and wide short shoulder loop",
+  "prompt": "Use case: stylized-concept. Make ONE distinct high-detail cute3D CLOTHING-ONLY transparent PNG variant. Input is an existing CLOTHING-ONLY overlay. Preserve EXACT canvas, accessory position, scale, sleeve pose, empty spaces and silhouette alignment. Change its design to: dark teal round acetate glasses with a sage policy notebook clipped under raised left arm, brass corner caps and wide short shoulder loop. Exact registered lens centers240,235 and315,247 diameter55. REMOVE old right hip notebook and strap. Place medium sage notebook x150..205 y345..416 at LEFT torso side under raised arm, short loop starts x171,y315 and ends185,347. No hand, no face. All upper face except glasses empty.. Coordinates are normalized512x512, scale proportionally for larger output. Do NOT recenter, enlarge or move this overlay. The mascot is NOT to be drawn. No head, hooded green body, skin, cream face, hands, feet, sprout, mannequin, background, ground, text or watermarks. True clean transparent alpha. Soft rounded toy3D style, fabric weave, refined stitches, upper-left diffuse lighting. Front facing. Move book clearly to LEFT side under raised arm, not right hip. Large readable notebook shape, brass corner details. No body parts or mannequin.",
+  "source": "C:\\Users\\Gigabyte\\.codex\\generated_images\\01a23630-f439-75d0-b246-fe2c6b2b70ac\\exec-db507fde-fcf4-4c40-b99c-410466c17a82.png",
+  "reference": "C:/VISUAL/AI BuildPhase/Buddy skins/skins_output/06-skin-scholar-glasses/skin-scholar-glasses-v01.png",
+  "status": "awaiting-Claude-review"
+}

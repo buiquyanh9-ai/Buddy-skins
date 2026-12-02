@@ -1,0 +1,8 @@
+{
+  "name": "skin-scholar-glasses-v03.png",
+  "variant": "bronze round glasses teal notebook ribbon bookmark",
+  "prompt": "Use case: stylized-concept. Make ONE distinct high-detail cute3D CLOTHING-ONLY transparent PNG variant. Input is an existing CLOTHING-ONLY overlay. Preserve EXACT canvas, accessory position, scale, sleeve pose, empty spaces and silhouette alignment. Change its design to: bronze round glasses teal notebook ribbon bookmark. Round eyeglass frames with transparent lens centers: left lens center x239 y235 right lens x315 y247 radius24, bridge x264..291 y240. Tiny policy notebook at lower right torso x338..391 y353..413 attached with shoulder strap, no hand. Everything else transparent.. Coordinates are normalized512x512, scale proportionally for larger output. Do NOT recenter, enlarge or move this overlay. The mascot is NOT to be drawn. No head, hooded green body, skin, cream face, hands, feet, sprout, mannequin, background, ground, text or watermarks. True clean transparent alpha. Soft rounded toy3D style, fabric weave, refined stitches, upper-left diffuse lighting. Front facing. Lenses must stay fully transparent, no eyes or face pixels. Preserve precise lens centers and notebook/strap positions from registered reference. Vary frame thickness/material, notebook shape, closure and bookmark details. Notebook20% larger, bottom<=435.",
+  "source": "C:\\Users\\Gigabyte\\.codex\\generated_images\\01a23630-f439-75d0-b246-fe2c6b2b70ac\\exec-79f25067-8295-49df-a6f9-ee670381a275.png",
+  "reference": "C:/VISUAL/AI BuildPhase/Buddy skins/skins_output/06-skin-scholar-glasses/skin-scholar-glasses-v01.png",
+  "status": "awaiting-Claude-review"
+}

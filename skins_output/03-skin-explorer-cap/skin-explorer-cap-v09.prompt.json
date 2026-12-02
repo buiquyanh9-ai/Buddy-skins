@@ -1,0 +1,8 @@
+{
+  "name": "skin-explorer-cap-v09.png",
+  "variant": "slate blue baseball cap worn BACKWARDS showing adjustable cream buckle strap at front, moss backpack straps and small rolled map clipped on strap",
+  "prompt": "Use case: stylized-concept. Make ONE distinct high-detail cute3D CLOTHING-ONLY transparent PNG variant. Input is an existing CLOTHING-ONLY overlay. Preserve EXACT canvas, accessory position, scale, sleeve pose, empty spaces and silhouette alignment. Change its design to: slate blue baseball cap worn BACKWARDS showing adjustable cream buckle strap at front, moss backpack straps and small rolled map clipped on strap. Exact registered backpack shoulder straps x156..197 and341..382 y309..419. Cap worn backwards: NO visor across forehead; cap back opening with adjustable buckle visible to viewer. Hat x158..378 y110..190, empty face below195. No sprout drawn.. Coordinates are normalized512x512, scale proportionally for larger output. Do NOT recenter, enlarge or move this overlay. The mascot is NOT to be drawn. No head, hooded green body, skin, cream face, hands, feet, sprout, mannequin, background, ground, text or watermarks. True clean transparent alpha. Soft rounded toy3D style, fabric weave, refined stitches, upper-left diffuse lighting. Front facing. This must visibly be a backward cap, not the same front visor cap. Tiny map roll only on shoulder strap below330, do not cover face/body. Keep full square canvas.",
+  "source": "C:\\Users\\Gigabyte\\.codex\\generated_images\\01a23630-f439-75d0-b246-fe2c6b2b70ac\\exec-3490d579-4c3f-4ea3-9560-9250419d62e2.png",
+  "reference": "C:/VISUAL/AI BuildPhase/Buddy skins/skins_output/03-skin-explorer-cap/skin-explorer-cap-v01.png",
+  "status": "awaiting-Claude-review"
+}

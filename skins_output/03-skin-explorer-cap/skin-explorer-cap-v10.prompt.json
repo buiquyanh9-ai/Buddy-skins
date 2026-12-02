@@ -1,0 +1,8 @@
+{
+  "name": "skin-explorer-cap-v10.png",
+  "variant": "royal blue soft baseball cap worn sideways RIGHT with visor projecting to the right, ivory seams, terracotta backpack straps with a small compass badge",
+  "prompt": "Use case: stylized-concept. Make ONE distinct high-detail cute3D CLOTHING-ONLY transparent PNG variant. Input is an existing CLOTHING-ONLY overlay. Preserve EXACT canvas, accessory position, scale, sleeve pose, empty spaces and silhouette alignment. Change its design to: royal blue soft baseball cap worn sideways RIGHT with visor projecting to the right, ivory seams, terracotta backpack straps with a small compass badge. Exact strap registration x156..197 and341..382 y309..419. Cap visibly angled RIGHT25degrees, visor points right, asymmetric panels and side bill. Hat within x150..390 y110..195; face below195 fully transparent. No sprout drawn.. Coordinates are normalized512x512, scale proportionally for larger output. Do NOT recenter, enlarge or move this overlay. The mascot is NOT to be drawn. No head, hooded green body, skin, cream face, hands, feet, sprout, mannequin, background, ground, text or watermarks. True clean transparent alpha. Soft rounded toy3D style, fabric weave, refined stitches, upper-left diffuse lighting. Front facing. Make a clear side-visor silhouette different from v08 left-facing and v09 backward. No character, green head, leaf or face. No extra body or side pockets.",
+  "source": "C:\\Users\\Gigabyte\\.codex\\generated_images\\01a23630-f439-75d0-b246-fe2c6b2b70ac\\exec-9dd1b147-76cc-4fff-b01d-029f9d55cf6c.png",
+  "reference": "C:/VISUAL/AI BuildPhase/Buddy skins/skins_output/03-skin-explorer-cap/skin-explorer-cap-v01.png",
+  "status": "awaiting-Claude-review"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "skin-office-blazer-v08.png",
+  "variant": "steel blue blazer cream collar burgundy bow tie",
+  "prompt": "Use case: stylized-concept. Make ONE distinct high-detail cute3D CLOTHING-ONLY transparent PNG variant. Input is an existing CLOTHING-ONLY overlay. Preserve EXACT canvas, accessory position, scale, sleeve pose, empty spaces and silhouette alignment. Change its design to: steel blue blazer cream collar burgundy bow tie. Professional blazer torso x158..373 y306..427 with asymmetrical sleeves matching raised left arm x124..177 y265..321 and right lowered arm x365..400 y321..385, shirt collar and tie below face. No face pixels or feet.. Coordinates are normalized512x512, scale proportionally for larger output. Do NOT recenter, enlarge or move this overlay. The mascot is NOT to be drawn. No head, hooded green body, skin, cream face, hands, feet, sprout, mannequin, background, ground, text or watermarks. True clean transparent alpha. Soft rounded toy3D style, fabric weave, refined stitches, upper-left diffuse lighting. Front facing. Vary lapel cuts, button arrangement, bow tie vs necktie as requested, pocket styles and fabric weave. Keep exact garment fit, no extra objects.",
+  "source": "C:\\Users\\Gigabyte\\.codex\\generated_images\\01a23630-f439-75d0-b246-fe2c6b2b70ac\\exec-f6c2b8bb-f4a8-4fc1-9736-6d5876eed79b.png",
+  "reference": "C:/VISUAL/AI BuildPhase/Buddy skins/skins_output/05-skin-office-blazer/skin-office-blazer-v01.png",
+  "status": "awaiting-Claude-review"
+}

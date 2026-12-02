@@ -1,0 +1,48 @@
+{
+  "source": "Buddy skins\\skins_output\\06-skin-scholar-glasses\\skin-scholar-glasses-v01.png",
+  "archive": "C:\\VISUAL\\AI BuildPhase\\Buddy skins\\skins_output\\_template\\unaligned\\skin-scholar-glasses-v01-before-registration.png",
+  "kind": "glasses",
+  "operations": [
+    {
+      "crop": [
+        0,
+        0,
+        512,
+        240
+      ],
+      "bbox": [
+        146,
+        150,
+        337,
+        236
+      ],
+      "destination": [
+        205,
+        208,
+        357,
+        277
+      ]
+    },
+    {
+      "crop": [
+        0,
+        240,
+        512,
+        512
+      ],
+      "bbox": [
+        130,
+        2,
+        353,
+        155
+      ],
+      "destination": [
+        165,
+        312,
+        391,
+        420
+      ]
+    }
+  ],
+  "status": "awaiting visual re-review"
+}

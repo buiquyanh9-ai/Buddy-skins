@@ -1,0 +1,8 @@
+{
+  "name": "skin-ambassador-crown-v04.png",
+  "variant": "rose gold leaf crown mint robe golden embroidered edge",
+  "prompt": "Use case: stylized-concept. Make ONE distinct high-detail cute3D CLOTHING-ONLY transparent PNG variant. Input is an existing CLOTHING-ONLY overlay. Preserve EXACT canvas, accessory position, scale, sleeve pose, empty spaces and silhouette alignment. Change its design to: rose gold leaf crown mint robe golden embroidered edge. Small gold emerald-leaf crown x202..356 y153..198 with open sprout gap x265..342 y100..153. Formal robe torso x159..373 y307..427 with raised left sleeve x124..177 y265..321 right sleeve x365..400 y321..385, gold trim. Face and leaf transparent, no skin or body.. Coordinates are normalized512x512, scale proportionally for larger output. Do NOT recenter, enlarge or move this overlay. The mascot is NOT to be drawn. No head, hooded green body, skin, cream face, hands, feet, sprout, mannequin, background, ground, text or watermarks. True clean transparent alpha. Soft rounded toy3D style, fabric weave, refined stitches, upper-left diffuse lighting. Front facing. Crown placement and open sprout space stay exactly as reference. Vary leaf crown silhouette, jewels, lapels, robe embroidered motifs, sash and sleeve cuffs to make clearly distinct variants, preserve fit.",
+  "source": "C:\\Users\\Gigabyte\\.codex\\generated_images\\01a23630-f439-75d0-b246-fe2c6b2b70ac\\exec-050a0a30-1d64-47af-836d-7eda5a576722.png",
+  "reference": "C:/VISUAL/AI BuildPhase/Buddy skins/skins_output/08-skin-ambassador-crown/skin-ambassador-crown-v01.png",
+  "status": "awaiting-Claude-review"
+}

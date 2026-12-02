@@ -1,0 +1,8 @@
+{
+  "name": "skin-scholar-glasses-v08.png",
+  "variant": "champagne gold round glasses plus a violet policy notebook worn centrally on chest like a large staff pass, mint neck strap",
+  "prompt": "Use case: stylized-concept. Make ONE distinct high-detail cute3D CLOTHING-ONLY transparent PNG variant. Input is an existing CLOTHING-ONLY overlay. Preserve EXACT canvas, accessory position, scale, sleeve pose, empty spaces and silhouette alignment. Change its design to: champagne gold round glasses plus a violet policy notebook worn centrally on chest like a large staff pass, mint neck strap. Keep exact reference glasses centers (240,235),(315,247), diameter55, clear lenses. REMOVE the notebook at hip and diagonal strap. NEW vertical violet notebook x245..299 y352..418 hanging at centerchest from mint V neckstrap starting x198,313 and336,313, meeting notebook at272,352. No strap across face. Tiny silver leaf closure.. Coordinates are normalized512x512, scale proportionally for larger output. Do NOT recenter, enlarge or move this overlay. The mascot is NOT to be drawn. No head, hooded green body, skin, cream face, hands, feet, sprout, mannequin, background, ground, text or watermarks. True clean transparent alpha. Soft rounded toy3D style, fabric weave, refined stitches, upper-left diffuse lighting. Front facing. Structural notebook layout change: center-chest vertical notebook, not at right hip. No hands, eyes, face or body. Glasses stay registered.",
+  "source": "C:\\Users\\Gigabyte\\.codex\\generated_images\\01a23630-f439-75d0-b246-fe2c6b2b70ac\\exec-121232a4-bc49-4906-ad4c-fb423ff4b195.png",
+  "reference": "C:/VISUAL/AI BuildPhase/Buddy skins/skins_output/06-skin-scholar-glasses/skin-scholar-glasses-v01.png",
+  "status": "awaiting-Claude-review"
+}

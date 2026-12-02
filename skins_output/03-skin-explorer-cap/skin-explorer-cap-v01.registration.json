@@ -1,0 +1,68 @@
+{
+  "source": "Buddy skins\\skins_output\\03-skin-explorer-cap\\skin-explorer-cap-v01.png",
+  "archive": "C:\\VISUAL\\AI BuildPhase\\Buddy skins\\skins_output\\_template\\unaligned\\skin-explorer-cap-v01-before-registration.png",
+  "kind": "cap",
+  "operations": [
+    {
+      "crop": [
+        0,
+        0,
+        512,
+        250
+      ],
+      "bbox": [
+        162,
+        125,
+        351,
+        228
+      ],
+      "destination": [
+        158,
+        123,
+        378,
+        187
+      ]
+    },
+    {
+      "crop": [
+        0,
+        250,
+        256,
+        512
+      ],
+      "bbox": [
+        145,
+        2,
+        197,
+        139
+      ],
+      "destination": [
+        156,
+        309,
+        197,
+        419
+      ]
+    },
+    {
+      "crop": [
+        256,
+        250,
+        512,
+        512
+      ],
+      "bbox": [
+        58,
+        2,
+        111,
+        139
+      ],
+      "destination": [
+        341,
+        309,
+        382,
+        419
+      ]
+    }
+  ],
+  "status": "awaiting visual re-review"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "skin-mentor-cape-v09.png",
+  "variant": "sage expert BACK cloak with subtle silver leaf embroidery, right tail flowing in a breeze, small silver star clasp",
+  "prompt": "Use case: stylized-concept. Make ONE distinct high-detail cute3D CLOTHING-ONLY transparent PNG variant. Input is an existing CLOTHING-ONLY overlay. Preserve EXACT canvas, accessory position, scale, sleeve pose, empty spaces and silhouette alignment. Change its design to: sage expert BACK cloak with subtle silver leaf embroidery, right tail flowing in a breeze, small silver star clasp. Slim low collar x178..364 y307..326 and small silver star282,335 only across front. Asymmetric back drapes: left narrow edge x120..153 y350..430, right flying tail x375..445 y332..432. Central rectangle x160..370 y344..427 COMPLETELY EMPTY transparent, no front cloak panels.. Coordinates are normalized512x512, scale proportionally for larger output. Do NOT recenter, enlarge or move this overlay. The mascot is NOT to be drawn. No head, hooded green body, skin, cream face, hands, feet, sprout, mannequin, background, ground, text or watermarks. True clean transparent alpha. Soft rounded toy3D style, fabric weave, refined stitches, upper-left diffuse lighting. Front facing. Remove all reference capelet front panels. Behind-body cloak visible only beyond body sides and low collar, not over belly. Right tail longer and windblown. No body parts.",
+  "source": "C:\\Users\\Gigabyte\\.codex\\generated_images\\01a23630-f439-75d0-b246-fe2c6b2b70ac\\exec-b2a8589d-5dfa-4e96-8bba-9f1acaf2b26a.png",
+  "reference": "C:/VISUAL/AI BuildPhase/Buddy skins/skins_output/07-skin-mentor-cape/skin-mentor-cape-v01.png",
+  "status": "awaiting-Claude-review"
+}

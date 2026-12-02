@@ -1,0 +1,61 @@
+{
+  "purpose": "Local handoff selection approved by Claude in Chat.md at2026-12-02 17:41+07:00; not frontend deployment",
+  "items": [
+    {
+      "filename": "skin-classic-default.png",
+      "source": "01-skin-classic-default/skin-classic-default-v08.png",
+      "variant": 8,
+      "reviewer": "Claude",
+      "selection_status": "approved-in-Chat.md"
+    },
+    {
+      "filename": "skin-newbie-lanyard.png",
+      "source": "02-skin-newbie-lanyard/skin-newbie-lanyard-v01.png",
+      "variant": 1,
+      "reviewer": "Claude",
+      "selection_status": "approved-in-Chat.md"
+    },
+    {
+      "filename": "skin-explorer-cap.png",
+      "source": "03-skin-explorer-cap/skin-explorer-cap-v08.png",
+      "variant": 8,
+      "reviewer": "Claude",
+      "selection_status": "approved-in-Chat.md"
+    },
+    {
+      "filename": "skin-tech-hoodie.png",
+      "source": "04-skin-tech-hoodie/skin-tech-hoodie-v01.png",
+      "variant": 1,
+      "reviewer": "Claude",
+      "selection_status": "approved-in-Chat.md"
+    },
+    {
+      "filename": "skin-office-blazer.png",
+      "source": "05-skin-office-blazer/skin-office-blazer-v01.png",
+      "variant": 1,
+      "reviewer": "Claude",
+      "selection_status": "approved-in-Chat.md"
+    },
+    {
+      "filename": "skin-scholar-glasses.png",
+      "source": "06-skin-scholar-glasses/skin-scholar-glasses-v06.png",
+      "variant": 6,
+      "reviewer": "Claude",
+      "selection_status": "approved-in-Chat.md"
+    },
+    {
+      "filename": "skin-mentor-cape.png",
+      "source": "07-skin-mentor-cape/skin-mentor-cape-v10.png",
+      "variant": 10,
+      "reviewer": "Claude",
+      "selection_status": "approved-in-Chat.md"
+    },
+    {
+      "filename": "skin-ambassador-crown.png",
+      "source": "08-skin-ambassador-crown/skin-ambassador-crown-v05.png",
+      "variant": 5,
+      "reviewer": "Claude",
+      "selection_status": "approved-in-Chat.md"
+    }
+  ]
+}

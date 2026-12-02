@@ -1,0 +1,8 @@
+{
+  "name": "skin-mentor-cape-v10.png",
+  "variant": "rich emerald satin BACK cape with pale ivory lining, softly split leaf-shaped rear tails and pearl silver star clasp",
+  "prompt": "Use case: stylized-concept. Make ONE distinct high-detail cute3D CLOTHING-ONLY transparent PNG variant. Input is an existing CLOTHING-ONLY overlay. Preserve EXACT canvas, accessory position, scale, sleeve pose, empty spaces and silhouette alignment. Change its design to: rich emerald satin BACK cape with pale ivory lining, softly split leaf-shaped rear tails and pearl silver star clasp. Only narrow collar x178..364 y307..325 and small silver star282,335 in front. Two narrow back tails x112..153 y336..436 and375..430 y334..436. Keep x160..370 y344..427 fully transparent; no capelet or breast panels. Preserve complete512squarecanvas and face area transparent.. Coordinates are normalized512x512, scale proportionally for larger output. Do NOT recenter, enlarge or move this overlay. The mascot is NOT to be drawn. No head, hooded green body, skin, cream face, hands, feet, sprout, mannequin, background, ground, text or watermarks. True clean transparent alpha. Soft rounded toy3D style, fabric weave, refined stitches, upper-left diffuse lighting. Front facing. True cape worn behind mascot, not a poncho. Delete old front panels. Distinct leaf shaped flowing rear tail edges at sides. No torso or hands.",
+  "source": "C:\\Users\\Gigabyte\\.codex\\generated_images\\01a23630-f439-75d0-b246-fe2c6b2b70ac\\exec-29acb6df-ca04-425a-97a8-fa738a57d3b6.png",
+  "reference": "C:/VISUAL/AI BuildPhase/Buddy skins/skins_output/07-skin-mentor-cape/skin-mentor-cape-v01.png",
+  "status": "awaiting-Claude-review"
+}

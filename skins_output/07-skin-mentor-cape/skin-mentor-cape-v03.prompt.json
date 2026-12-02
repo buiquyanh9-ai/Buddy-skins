@@ -1,0 +1,8 @@
+{
+  "name": "skin-mentor-cape-v03.png",
+  "variant": "seafoam woven cape dark teal hem silver star pin",
+  "prompt": "Use case: stylized-concept. Make ONE distinct high-detail cute3D CLOTHING-ONLY transparent PNG variant. Input is an existing CLOTHING-ONLY overlay. Preserve EXACT canvas, accessory position, scale, sleeve pose, empty spaces and silhouette alignment. Change its design to: seafoam woven cape dark teal hem silver star pin. Teal expert cape behind shoulders, side drapes x122..173 y310..432 and x367..419 y310..437. Central torso and face fully transparent except a slim collar y309..328 and silver star chest brooch x282 y335. Open front cape must not cover body center. No body parts.. Coordinates are normalized512x512, scale proportionally for larger output. Do NOT recenter, enlarge or move this overlay. The mascot is NOT to be drawn. No head, hooded green body, skin, cream face, hands, feet, sprout, mannequin, background, ground, text or watermarks. True clean transparent alpha. Soft rounded toy3D style, fabric weave, refined stitches, upper-left diffuse lighting. Front facing. Preserve low collar below face, open middle torso, small star centered low. Keep current registered side drape size/positions. Vary scalloped/straight hems, velvet/satin/woven texture, embroidery and star/clasp detail, not only color. Side drapes flare behind shoulders and body, central belly completely open. No upright collar.",
+  "source": "C:\\Users\\Gigabyte\\.codex\\generated_images\\01a23630-f439-75d0-b246-fe2c6b2b70ac\\exec-6aed8789-c5d4-4fe5-93c9-947b89f7dad0.png",
+  "reference": "C:/VISUAL/AI BuildPhase/Buddy skins/skins_output/07-skin-mentor-cape/skin-mentor-cape-v01.png",
+  "status": "awaiting-Claude-review"
+}

@@ -1,0 +1,5 @@
+{
+  "source": "C:\\Users\\Gigabyte\\.codex\\generated_images\\01a23630-f439-75d0-b246-fe2c6b2b70ac\\exec-d437c5eb-2496-40e5-8cca-14a40ebdf571.png",
+  "prompt": "Image1 is target transparent accessory overlay. Image2 is character ALIGNMENT GUIDE ONLY. Change only accessory placement and size to FIT image2, then output ONLY accessories with original canvas, no character. Cap currently floats above head: LOWER cap to rest on top of green head, brim just above cream face at normalized512 y180. Let sprout poke through open gap. Reduce cap width slightly to210px. Backpack straps currently too large and crossing cheeks: shorten them to start BELOW FACE at y310, end y415; move left strap x168..195 right strap x344..367. Side pockets must stop at420, not feet. All face/head/leaf/body/hands/feet from guide must be absent transparent. Keep blue cotton cap and mint woven straps and tan buckles, detailed3D style. Do not render image2 character, only use shape for fit.",
+  "method": "built-in image_gen alignment edit"
+}

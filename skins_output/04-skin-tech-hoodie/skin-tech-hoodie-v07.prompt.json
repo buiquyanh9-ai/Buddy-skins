@@ -1,0 +1,8 @@
+{
+  "name": "skin-tech-hoodie-v07.png",
+  "variant": "blue purple color block hoodie white headphones",
+  "prompt": "Use case: stylized-concept. Make ONE distinct high-detail cute3D CLOTHING-ONLY transparent PNG variant. Input is an existing CLOTHING-ONLY overlay. Preserve EXACT canvas, accessory position, scale, sleeve pose, empty spaces and silhouette alignment. Change its design to: blue purple color block hoodie white headphones. Technology hoodie on torso x158..373 y306..427, asymmetrical raised left sleeve x124..177 y265..322, lowered right sleeve x366..400 y321..385. Hood behind neckline, over-ear headphones resting around collar below face y308..353. Face and leaf empty.. Coordinates are normalized512x512, scale proportionally for larger output. Do NOT recenter, enlarge or move this overlay. The mascot is NOT to be drawn. No head, hooded green body, skin, cream face, hands, feet, sprout, mannequin, background, ground, text or watermarks. True clean transparent alpha. Soft rounded toy3D style, fabric weave, refined stitches, upper-left diffuse lighting. Front facing. Preserve low folded hood shape; never raise it into face, top collar stays below y300. Headphones rest on chest. Vary pullover/zipper, knit/ribbed/cotton tech fabric, kangaroo pocket/split pockets, circuit embroidery designs and headphone shape, not only color. Exact raised sleeve geometry unchanged.",
+  "source": "C:\\Users\\Gigabyte\\.codex\\generated_images\\01a23630-f439-75d0-b246-fe2c6b2b70ac\\exec-b3811766-7ebf-414d-8e6e-0a768de53416.png",
+  "reference": "C:/VISUAL/AI BuildPhase/Buddy skins/skins_output/04-skin-tech-hoodie/skin-tech-hoodie-v01.png",
+  "status": "awaiting-Claude-review"
+}

@@ -1,0 +1,28 @@
+{
+  "source": "Buddy skins\\skins_output\\07-skin-mentor-cape\\skin-mentor-cape-v01.png",
+  "archive": "C:\\VISUAL\\AI BuildPhase\\Buddy skins\\skins_output\\_template\\unaligned\\skin-mentor-cape-v01-before-registration.png",
+  "kind": "cape",
+  "operations": [
+    {
+      "crop": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "bbox": [
+        129,
+        242,
+        384,
+        373
+      ],
+      "destination": [
+        120,
+        307,
+        410,
+        438
+      ]
+    }
+  ],
+  "status": "awaiting visual re-review"
+}

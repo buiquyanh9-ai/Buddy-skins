@@ -1,0 +1,8 @@
+{
+  "name": "skin-explorer-cap-v05.png",
+  "variant": "cobalt blue explorer BUCKET safari hat with ivory stitched soft brim, silver-gray backpack shoulder straps, tiny stitched leaf emblem",
+  "prompt": "Use case: stylized-concept. Make ONE distinct high-detail cute3D CLOTHING-ONLY transparent PNG variant. Input is an existing CLOTHING-ONLY overlay. Preserve EXACT canvas, accessory position, scale, sleeve pose, empty spaces and silhouette alignment. Change its design to: cobalt blue explorer BUCKET safari hat with ivory stitched soft brim, silver-gray backpack shoulder straps, tiny stitched leaf emblem. Replace baseball cap entirely with a clearly distinct soft BUCKET hat, broad sloped side brim and rounded low cylindrical crown, within x150..390 y110..195. Transparent opening for plant sprout on righttop, no leaf included. Shoulder straps exact x156..197 and341..382 y309..419. Face below195 empty.. Coordinates are normalized512x512, scale proportionally for larger output. Do NOT recenter, enlarge or move this overlay. The mascot is NOT to be drawn. No head, hooded green body, skin, cream face, hands, feet, sprout, mannequin, background, ground, text or watermarks. True clean transparent alpha. Soft rounded toy3D style, fabric weave, refined stitches, upper-left diffuse lighting. Front facing. This must be a BUCKET/safari hat, NOT another front baseball cap. No front baseball visor, brim all around. No face, body, sprout or side pockets.",
+  "source": "C:\\Users\\Gigabyte\\.codex\\generated_images\\01a23630-f439-75d0-b246-fe2c6b2b70ac\\exec-362d0d13-a0a5-4f23-bff4-40ba2b7642e3.png",
+  "reference": "C:/VISUAL/AI BuildPhase/Buddy skins/skins_output/03-skin-explorer-cap/skin-explorer-cap-v01.png",
+  "status": "awaiting-Claude-review"
+}

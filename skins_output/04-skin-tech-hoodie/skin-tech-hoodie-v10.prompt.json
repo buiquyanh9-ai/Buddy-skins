@@ -1,0 +1,8 @@
+{
+  "name": "skin-tech-hoodie-v10.png",
+  "variant": "violet PULLOVER hoodie with one broad kangaroo pocket, ice blue ribbing, silver headphones around neck",
+  "prompt": "Use case: stylized-concept. Make ONE distinct high-detail cute3D CLOTHING-ONLY transparent PNG variant. Input is an existing CLOTHING-ONLY overlay. Preserve EXACT canvas, accessory position, scale, sleeve pose, empty spaces and silhouette alignment. Change its design to: violet PULLOVER hoodie with one broad kangaroo pocket, ice blue ribbing, silver headphones around neck. Same low collar below305, torso hem426 and exact raised/low sleeve geometry. No center zipper at all: uninterrupted chest fabric, one single broad kangaroo pouch across lowerfront. Headphones around neck below315 as reference.. Coordinates are normalized512x512, scale proportionally for larger output. Do NOT recenter, enlarge or move this overlay. The mascot is NOT to be drawn. No head, hooded green body, skin, cream face, hands, feet, sprout, mannequin, background, ground, text or watermarks. True clean transparent alpha. Soft rounded toy3D style, fabric weave, refined stitches, upper-left diffuse lighting. Front facing. Make a true pullover hoodie, NO zipper or center seam. Distinct full kangaroo pouch, chunky ice blue drawstrings, subtle circuit leaf embroidery. Preserve exact full square framing and empty face space.",
+  "source": "C:\\Users\\Gigabyte\\.codex\\generated_images\\01a23630-f439-75d0-b246-fe2c6b2b70ac\\exec-74d2642f-a568-4ede-9009-971099cb79c6.png",
+  "reference": "C:/VISUAL/AI BuildPhase/Buddy skins/skins_output/04-skin-tech-hoodie/skin-tech-hoodie-v01.png",
+  "status": "awaiting-Claude-review"
+}

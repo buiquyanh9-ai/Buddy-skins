@@ -1,0 +1,8 @@
+{
+  "name": "skin-explorer-cap-v07.png",
+  "variant": "petrol blue corduroy cap tan leather backpack straps",
+  "prompt": "Use case: stylized-concept. Make ONE distinct high-detail cute3D CLOTHING-ONLY transparent PNG variant. Input is an existing CLOTHING-ONLY overlay. Preserve EXACT canvas, accessory position, scale, sleeve pose, empty spaces and silhouette alignment. Change its design to: petrol blue corduroy cap tan leather backpack straps. Blue baseball cap over head upper rim x165..378 y152..198, open sprout gap x265..342 y100..156. Backpack shoulder straps x163..198 and x340..367 y306..413, small backpack side pockets. Do not draw head, leaf, face or body.. Coordinates are normalized512x512, scale proportionally for larger output. Do NOT recenter, enlarge or move this overlay. The mascot is NOT to be drawn. No head, hooded green body, skin, cream face, hands, feet, sprout, mannequin, background, ground, text or watermarks. True clean transparent alpha. Soft rounded toy3D style, fabric weave, refined stitches, upper-left diffuse lighting. Front facing. Keep current registered cap and shoulder strap positions EXACTLY. No sprout or leaf. No pockets on sides. Vary cap paneling/visor, fabric texture, tiny embroidered leaf emblem and strap buckles/material, not only colors. Cap tilt15 degrees while keeping brim above face; leaf space empty.",
+  "source": "C:\\Users\\Gigabyte\\.codex\\generated_images\\01a23630-f439-75d0-b246-fe2c6b2b70ac\\exec-77dc9321-46d8-423e-9357-d856b48ef643.png",
+  "reference": "C:/VISUAL/AI BuildPhase/Buddy skins/skins_output/03-skin-explorer-cap/skin-explorer-cap-v01.png",
+  "status": "awaiting-Claude-review"
+}

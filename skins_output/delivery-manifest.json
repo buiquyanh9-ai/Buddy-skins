@@ -1,0 +1,1098 @@
+{
+  "created_at": "2026-12-02T17:44:27.732097+07:00",
+  "generation": "built-in image_gen; separate call per design",
+  "final_review": {
+    "reviewer": "Claude",
+    "status": "80/80 PASS",
+    "time": "2026-12-02T17:41:00+07:00",
+    "evidence": [
+      "REVIEW_SUMMARY.md",
+      "Chat.md"
+    ]
+  },
+  "variants": [
+    {
+      "file": "01-skin-classic-default/skin-classic-default-v01.png",
+      "sha256": "92355fbda2dc6f304152bf7d8cc2e36d80ab26f394638b2453b916b9eb55db0b",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "7.5",
+        "status": "PASS",
+        "notes": "Khăn ôm đúng đường nối đầu–thân, không che mặt, có đường may. Còn ~818 px alpha mờ (1–29) rải rác (bóng ma thân Buddy) → cần clean. Màu hơi trùng thân, có thể tăng tương phản."
+      },
+      "provenance_files": [
+        "01-skin-classic-default/skin-classic-default-v01.prompt.json"
+      ]
+    },
+    {
+      "file": "01-skin-classic-default/skin-classic-default-v02.png",
+      "sha256": "bc43a4003e36b1774101040a5a0701c4821b3e8ad6f7fb8dad92fa5f314250da",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.0",
+        "status": "PASS",
+        "notes": "Viền kem tạo tương phản tốt, nơ chính giữa cân đối, đúng vị trí cổ. Vẫn còn 992 px alpha mờ cần clean."
+      },
+      "provenance_files": [
+        "01-skin-classic-default/skin-classic-default-v02.prompt.json"
+      ]
+    },
+    {
+      "file": "01-skin-classic-default/skin-classic-default-v03.png",
+      "sha256": "ab059750e89208ca4325dd0f41e8dd2f251a52e2d704e800578fa60b7ce47139",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.0",
+        "status": "PASS",
+        "notes": "Bandana tam giác + lá thêu chi tiết cao, nút thắt lệch phải tự nhiên. Màu sage vẫn sát màu thân → nên có bản tương phản mạnh hơn. 1058 px alpha mờ."
+      },
+      "provenance_files": [
+        "01-skin-classic-default/skin-classic-default-v03.prompt.json"
+      ]
+    },
+    {
+      "file": "01-skin-classic-default/skin-classic-default-v04.png",
+      "sha256": "9350ea56497562b40fd09b2f96e7cd986f52d5a3dcdf0fb337f90888ee02f254",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.5",
+        "status": "PASS",
+        "notes": "Khăn len gân emerald: tương phản tốt nhất tới giờ, vân len rất chi tiết. Hơi hẹp so với thân (x164–347) → nhìn như đeo phía trước hơn là quấn quanh cổ. Alpha sạch."
+      },
+      "provenance_files": [
+        "01-skin-classic-default/skin-classic-default-v04.prompt.json"
+      ]
+    },
+    {
+      "file": "01-skin-classic-default/skin-classic-default-v05.png",
+      "sha256": "940d2ac26c15597445532eaa54a4829e2a84091a2f29315e1431ac11651dcad1",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "7.5",
+        "status": "PASS",
+        "notes": "Vòng satin + nơ đá ngọc sang, chất liệu bóng đẹp. Màu celadon nhạt vẫn chìm vào thân; nơ hơi nhỏ ở kích thước avatar. Alpha sạch."
+      },
+      "provenance_files": [
+        "01-skin-classic-default/skin-classic-default-v05.prompt.json"
+      ]
+    },
+    {
+      "file": "01-skin-classic-default/skin-classic-default-v06.png",
+      "sha256": "f79f43083a581234127a6266f89cab8586b7bd2bb8b9a9f488dfd936e053feb2",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.0",
+        "status": "PASS",
+        "notes": "Khăn linen xanh rừng viền vỏ sò, nơ to rõ, tương phản tốt."
+      },
+      "provenance_files": [
+        "01-skin-classic-default/skin-classic-default-v06.prompt.json"
+      ]
+    },
+    {
+      "file": "01-skin-classic-default/skin-classic-default-v07.png",
+      "sha256": "9264681ce578006b753fc0f2abaa2438c49aa8c047fd9c3d3d90b258183d11ae",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "7.0",
+        "status": "PASS (sửa lần 1)",
+        "notes": "Đã hạ xuống y≥303, mặt thông thoáng. Vòng trong phía sau hơi lộ như chiếc nhẫn nổi; màu sage chìm. Bản ban đầu 6.0 FAIL do che cằm."
+      },
+      "provenance_files": [
+        "01-skin-classic-default/skin-classic-default-v07.prompt.json",
+        "01-skin-classic-default/skin-classic-default-v07.repair.json"
+      ]
+    },
+    {
+      "file": "01-skin-classic-default/skin-classic-default-v08.png",
+      "sha256": "7756af36e675bd8e04bdcbe396c9b6c8599e3fa6f7ddc79800d248a36c0e9a7d",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.5",
+        "status": "PASS",
+        "notes": "Khăn cotton trắng viền chỉ xanh: tương phản mạnh nhất, dễ đọc ở cỡ avatar, đúng tinh thần \"tối giản\"."
+      },
+      "provenance_files": [
+        "01-skin-classic-default/skin-classic-default-v08.prompt.json"
+      ]
+    },
+    {
+      "file": "01-skin-classic-default/skin-classic-default-v09.png",
+      "sha256": "2c2394e379e54ec7c5ae24365e1b4216f582dc7dda25645b81dd8b44ca2f058c",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.0",
+        "status": "PASS",
+        "notes": "Dây bện olive + khóa lá, chất liệu khác biệt rõ. Hơi tràn mép trái (x138) nhưng vẫn hợp lý."
+      },
+      "provenance_files": [
+        "01-skin-classic-default/skin-classic-default-v09.prompt.json"
+      ]
+    },
+    {
+      "file": "01-skin-classic-default/skin-classic-default-v10.png",
+      "sha256": "35c6db297a848dce375245ae81e175561fd7a0c8f06a4531827a4da3b9487db7",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.0",
+        "status": "PASS",
+        "notes": "Cravat teal + ghim vàng, màu khác biệt rõ với cả folder, nơ gọn."
+      },
+      "provenance_files": [
+        "01-skin-classic-default/skin-classic-default-v10.prompt.json"
+      ]
+    },
+    {
+      "file": "02-skin-newbie-lanyard/skin-newbie-lanyard-v01.png",
+      "sha256": "6414d262360e135e7a7fc447b43aeb352bf9f4a6ee7b40aa441e9cac529f6008",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "status": "See Chat.md for latest review"
+      },
+      "provenance_files": [
+        "02-skin-newbie-lanyard/skin-newbie-lanyard-v01.prompt.json",
+        "02-skin-newbie-lanyard/skin-newbie-lanyard-v01.repair.json"
+      ]
+    },
+    {
+      "file": "02-skin-newbie-lanyard/skin-newbie-lanyard-v02.png",
+      "sha256": "e5f0add7108b48c4dac94551b6c8f033b75a00fc64079b9cedd23d63e571c24b",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.0",
+        "status": "PASS",
+        "notes": "Polo sage cổ trắng + mảng trắng hai bên, thẻ lá rõ."
+      },
+      "provenance_files": [
+        "02-skin-newbie-lanyard/skin-newbie-lanyard-v02.prompt.json"
+      ]
+    },
+    {
+      "file": "02-skin-newbie-lanyard/skin-newbie-lanyard-v03.png",
+      "sha256": "08960236a0e3c3e68bcdab8276baf98ca8b088bbfcbfc1ac0c15bcdba01b9d59",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.0",
+        "status": "PASS",
+        "notes": "Polo emerald đậm viền trắng, tương phản mạnh, dây kẻ sọc."
+      },
+      "provenance_files": [
+        "02-skin-newbie-lanyard/skin-newbie-lanyard-v03.prompt.json"
+      ]
+    },
+    {
+      "file": "02-skin-newbie-lanyard/skin-newbie-lanyard-v04.png",
+      "sha256": "58cc33bb522eeb462e1f04285b2d1110e1b88b42ca33bda62b89648f056f0e62",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.0",
+        "status": "PASS",
+        "notes": "Raglan trắng tay xanh. Lưu ý: v02–v04 cùng bố cục cổ/thẻ/dây → v05+ cần đổi form (thẻ dọc, túi ngực, kẻ sọc ngang, khóa thẻ kiểu yoyo…)."
+      },
+      "provenance_files": [
+        "02-skin-newbie-lanyard/skin-newbie-lanyard-v04.prompt.json"
+      ]
+    },
+    {
+      "file": "02-skin-newbie-lanyard/skin-newbie-lanyard-v05.png",
+      "sha256": "ee38c31765279aa4e2d4da7d00695a663dadbb501de07a35f3e726bcfccab641",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.0",
+        "status": "PASS",
+        "notes": "Polo mint + dải trắng ngang, dây kẻ trắng-xanh, thẻ có lá. Thẻ nằm thấp (y≈380–420) vẫn trong thân, ok."
+      },
+      "provenance_files": [
+        "02-skin-newbie-lanyard/skin-newbie-lanyard-v05.prompt.json"
+      ]
+    },
+    {
+      "file": "02-skin-newbie-lanyard/skin-newbie-lanyard-v06.png",
+      "sha256": "221ff9b164b493c5896f35cfa81267467c1b8e0120dd67e962ce13625e90b3e9",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.5",
+        "status": "PASS",
+        "notes": "Polo xanh rừng tay kem, khung thẻ vàng nổi bật — sang nhất nhóm, đúng tinh thần \"đồng phục\"."
+      },
+      "provenance_files": [
+        "02-skin-newbie-lanyard/skin-newbie-lanyard-v06.prompt.json"
+      ]
+    },
+    {
+      "file": "02-skin-newbie-lanyard/skin-newbie-lanyard-v07.png",
+      "sha256": "86db53fdb1b38172f495b42fc33ab20d78f826d74f68a8a93a785dc198f7e651",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.5",
+        "status": "PASS",
+        "notes": "Polo kem + túi ngực thêu lá + kẹp yoyo teal → khác form rõ so với v01–v06, rất chi tiết."
+      },
+      "provenance_files": [
+        "02-skin-newbie-lanyard/skin-newbie-lanyard-v07.prompt.json"
+      ]
+    },
+    {
+      "file": "02-skin-newbie-lanyard/skin-newbie-lanyard-v08.png",
+      "sha256": "a019ee0973e8586f0979a5d3ce6d2542ac8fadaac3e8fb821cfff8a6430ceba5",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.5",
+        "status": "PASS",
+        "notes": "Polo kẻ sọc ngang xanh-trắng, cổ kem, thẻ dọc → form mới rõ rệt."
+      },
+      "provenance_files": [
+        "02-skin-newbie-lanyard/skin-newbie-lanyard-v08.prompt.json"
+      ]
+    },
+    {
+      "file": "02-skin-newbie-lanyard/skin-newbie-lanyard-v09.png",
+      "sha256": "9a9b185a271cd298ba88c319af75ac13cce282ef1360090b501d5b0abfc26c3b",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.0",
+        "status": "PASS",
+        "notes": "Polo mint phối chéo trắng, cổ thêu lá, dây kẻ."
+      },
+      "provenance_files": [
+        "02-skin-newbie-lanyard/skin-newbie-lanyard-v09.prompt.json"
+      ]
+    },
+    {
+      "file": "02-skin-newbie-lanyard/skin-newbie-lanyard-v10.png",
+      "sha256": "9120707cb3b23fd5061828f9497d822e0b8fa1698607c6d0d247eb04746d01ca",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.0",
+        "status": "PASS",
+        "notes": "Polo kem-xanh phối chéo, dây lanyard bện thừng — chi tiết dây mới lạ."
+      },
+      "provenance_files": [
+        "02-skin-newbie-lanyard/skin-newbie-lanyard-v10.prompt.json"
+      ]
+    },
+    {
+      "file": "03-skin-explorer-cap/skin-explorer-cap-v01.png",
+      "sha256": "5ffbebd0e04e73295ea0cbae9698633f05e9c56fc06515263acf7a60f39618b6",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "status": "See Chat.md for latest review"
+      },
+      "provenance_files": [
+        "03-skin-explorer-cap/skin-explorer-cap-v01.extraction.json",
+        "03-skin-explorer-cap/skin-explorer-cap-v01.prompt.json",
+        "03-skin-explorer-cap/skin-explorer-cap-v01.registration.json",
+        "03-skin-explorer-cap/skin-explorer-cap-v01.repair.json"
+      ]
+    },
+    {
+      "file": "03-skin-explorer-cap/skin-explorer-cap-v02.png",
+      "sha256": "d0f542e4cbbc8fdf6ee924e288381ded2de3f8483e2f0467d284fd07db817cf8",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "7.5",
+        "status": "PASS",
+        "notes": "Mũ denim navy thêu mầm + ba lô cam nổi bật. Mũ vẫn thẳng, chưa lệch."
+      },
+      "provenance_files": [
+        "03-skin-explorer-cap/skin-explorer-cap-v02.prompt.json"
+      ]
+    },
+    {
+      "file": "03-skin-explorer-cap/skin-explorer-cap-v03.png",
+      "sha256": "3f8cbc54ae43ed1793af45967b658cf3065333ba7d3fecf291844adf506077d8",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "7.5",
+        "status": "PASS",
+        "notes": "Mũ denim 2 tông viền kem + ba lô olive quai be. Đẹp, vẫn chưa lệch."
+      },
+      "provenance_files": [
+        "03-skin-explorer-cap/skin-explorer-cap-v03.prompt.json"
+      ]
+    },
+    {
+      "file": "03-skin-explorer-cap/skin-explorer-cap-v04.png",
+      "sha256": "aeb067b7b0635cdbed6670405595152a44a2f4397fb1f6661fdecfb6a14f0b44",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "status": "See Chat.md for latest review"
+      },
+      "provenance_files": [
+        "03-skin-explorer-cap/skin-explorer-cap-v04.prompt.json"
+      ]
+    },
+    {
+      "file": "03-skin-explorer-cap/skin-explorer-cap-v05.png",
+      "sha256": "2c5f9e23d5e5330d9f7827707cfc856c9c1078c99143b6c964817b0537ac3f62",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "status": "See Chat.md for latest review"
+      },
+      "provenance_files": [
+        "03-skin-explorer-cap/skin-explorer-cap-v05.prompt.json"
+      ]
+    },
+    {
+      "file": "03-skin-explorer-cap/skin-explorer-cap-v06.png",
+      "sha256": "fb03d4b2784f4f810f2d05e6738d1aa73df79603cf988218427c74231dce0407",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "7.0",
+        "status": "PASS",
+        "notes": "Mũ denim nhạt + ba lô vàng mù tạt. Cùng form."
+      },
+      "provenance_files": [
+        "03-skin-explorer-cap/skin-explorer-cap-v06.prompt.json"
+      ]
+    },
+    {
+      "file": "03-skin-explorer-cap/skin-explorer-cap-v07.png",
+      "sha256": "76ccc1c4231f5082d06e1f4a1f9500b560fda6e228713b8c423f431221edccca",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "7.0",
+        "status": "PASS",
+        "notes": "Mũ corduroy teal đậm + ba lô cam đất. Cùng form."
+      },
+      "provenance_files": [
+        "03-skin-explorer-cap/skin-explorer-cap-v07.prompt.json"
+      ]
+    },
+    {
+      "file": "03-skin-explorer-cap/skin-explorer-cap-v08.png",
+      "sha256": "31e7a128a941c09e2ef329f71f9fb6c457c7b01c417631eee729d892617bf8a9",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "status": "See Chat.md for latest review"
+      },
+      "provenance_files": [
+        "03-skin-explorer-cap/skin-explorer-cap-v08.prompt.json"
+      ]
+    },
+    {
+      "file": "03-skin-explorer-cap/skin-explorer-cap-v09.png",
+      "sha256": "d14c2e4af46aced3d8eab6b0fd7cd22848e526eaaff136cb5a39dcc2bb57baca",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "status": "See Chat.md for latest review"
+      },
+      "provenance_files": [
+        "03-skin-explorer-cap/skin-explorer-cap-v09.prompt.json"
+      ]
+    },
+    {
+      "file": "03-skin-explorer-cap/skin-explorer-cap-v10.png",
+      "sha256": "7bcbacc52fba7754534186ed14d8adbdd97b88db7ab1da5c6e0cb3e1e79e6ca6",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "status": "See Chat.md for latest review"
+      },
+      "provenance_files": [
+        "03-skin-explorer-cap/skin-explorer-cap-v10.prompt.json"
+      ]
+    },
+    {
+      "file": "04-skin-tech-hoodie/skin-tech-hoodie-v01.png",
+      "sha256": "de62c974ddfa69e62e99fb8e0eacffe5e6da837b51a1b4993efab7e4ce00ad66",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "status": "See Chat.md for latest review"
+      },
+      "provenance_files": [
+        "04-skin-tech-hoodie/skin-tech-hoodie-v01.prompt.json",
+        "04-skin-tech-hoodie/skin-tech-hoodie-v01.repair.json"
+      ]
+    },
+    {
+      "file": "04-skin-tech-hoodie/skin-tech-hoodie-v02.png",
+      "sha256": "6d44e91efd08775b298baa64d66952ecc452f1ea8ecba02e2756c22bf37796ae",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.5",
+        "status": "PASS",
+        "notes": "Hoodie lavender + tai nghe mint, mạch điện cyan — tông xanh tím rất đúng brief."
+      },
+      "provenance_files": [
+        "04-skin-tech-hoodie/skin-tech-hoodie-v02.prompt.json"
+      ]
+    },
+    {
+      "file": "04-skin-tech-hoodie/skin-tech-hoodie-v03.png",
+      "sha256": "aad6ad6b7de5e34fd07aed99a6631dbfd503d4c9a2e44c9fd89500ae81df1f02",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.5",
+        "status": "PASS",
+        "notes": "Tím than + tai nghe đen đèn cyan, nhiều chi tiết kỹ thuật (zip túi, vạch phản quang)."
+      },
+      "provenance_files": [
+        "04-skin-tech-hoodie/skin-tech-hoodie-v03.prompt.json"
+      ]
+    },
+    {
+      "file": "04-skin-tech-hoodie/skin-tech-hoodie-v04.png",
+      "sha256": "ee2b7f525d0fb3bba47b5615304759a26674d2ad41ecce331460c944fd842944",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.0",
+        "status": "PASS",
+        "notes": "Periwinkle + mảng kem trước ngực, bo tay kem. Hơi \"varsity\" hơn \"tech\" nhưng vẫn đẹp."
+      },
+      "provenance_files": [
+        "04-skin-tech-hoodie/skin-tech-hoodie-v04.prompt.json"
+      ]
+    },
+    {
+      "file": "04-skin-tech-hoodie/skin-tech-hoodie-v05.png",
+      "sha256": "2d28297c24a280babe21064366d89749cc8828b8c2be2f5ac3357e04268517e5",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "7.5",
+        "status": "PASS",
+        "notes": "Navy mạch cyan + tai nghe xanh kim loại, đẹp nhưng gần như trùng v01/v03."
+      },
+      "provenance_files": [
+        "04-skin-tech-hoodie/skin-tech-hoodie-v05.prompt.json"
+      ]
+    },
+    {
+      "file": "04-skin-tech-hoodie/skin-tech-hoodie-v06.png",
+      "sha256": "f4d299ae49b6524ff610667b48b7d880e7ce7adce866ba73309e8903ac85e91d",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "7.5",
+        "status": "PASS",
+        "notes": "Lavender + tai nghe bạc — gần trùng v02."
+      },
+      "provenance_files": [
+        "04-skin-tech-hoodie/skin-tech-hoodie-v06.prompt.json"
+      ]
+    },
+    {
+      "file": "04-skin-tech-hoodie/skin-tech-hoodie-v07.png",
+      "sha256": "f341a3dfa41780ec597d88098d1ba547760973997403c7ce03cca8cec48f2b3e",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.5",
+        "status": "PASS",
+        "notes": "Phối cobalt/tím 2 nửa + tai nghe trắng, vòng tròn công nghệ — khác biệt rõ."
+      },
+      "provenance_files": [
+        "04-skin-tech-hoodie/skin-tech-hoodie-v07.prompt.json"
+      ]
+    },
+    {
+      "file": "04-skin-tech-hoodie/skin-tech-hoodie-v08.png",
+      "sha256": "798cddde7ebb0d0f07de9430758a3c76b973dbb5ea4244fc7da8ba3ebb5b12f2",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "status": "See Chat.md for latest review"
+      },
+      "provenance_files": [
+        "04-skin-tech-hoodie/skin-tech-hoodie-v08.prompt.json"
+      ]
+    },
+    {
+      "file": "04-skin-tech-hoodie/skin-tech-hoodie-v09.png",
+      "sha256": "487c482c379c201f489042cb6a3930acecd72bac69f41d574ad07d12047f3cbb",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "status": "See Chat.md for latest review"
+      },
+      "provenance_files": [
+        "04-skin-tech-hoodie/skin-tech-hoodie-v09.prompt.json"
+      ]
+    },
+    {
+      "file": "04-skin-tech-hoodie/skin-tech-hoodie-v10.png",
+      "sha256": "3c20e1b3a3aa287da5bf0426d46a6df9fc6368039e4df37f87da4162d237380e",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "status": "See Chat.md for latest review"
+      },
+      "provenance_files": [
+        "04-skin-tech-hoodie/skin-tech-hoodie-v10.prompt.json"
+      ]
+    },
+    {
+      "file": "05-skin-office-blazer/skin-office-blazer-v01.png",
+      "sha256": "9aebaa9029cd1bdaf5c15f063331a2a708da7ba65a05fa00c50e7c22bbcb8915",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.5",
+        "status": "PASS",
+        "notes": "Vest navy, sơ mi kem, cà vạt xanh lá, nút vàng; tay áo trái theo tay giơ. Gọn gàng chuyên nghiệp."
+      },
+      "provenance_files": [
+        "05-skin-office-blazer/skin-office-blazer-v01.prompt.json"
+      ]
+    },
+    {
+      "file": "05-skin-office-blazer/skin-office-blazer-v02.png",
+      "sha256": "c6332b03a8c7c54f5547cea21b0e0340973430a91d36df6112049de0a35195c3",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.5",
+        "status": "PASS",
+        "notes": "Vest xám than 2 hàng nút vàng + nơ mint, khăn túi ngực. Sang và khác rõ v01."
+      },
+      "provenance_files": [
+        "05-skin-office-blazer/skin-office-blazer-v02.prompt.json"
+      ]
+    },
+    {
+      "file": "05-skin-office-blazer/skin-office-blazer-v03.png",
+      "sha256": "f5f40c94504433348449921d362ddcc424352be28b32b305aec856585b4aeb1b",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.0",
+        "status": "PASS",
+        "notes": "Navy + sơ mi xanh nhạt + cà vạt bạc, chỉ khâu trắng nổi. Hơi gần v01 về màu."
+      },
+      "provenance_files": [
+        "05-skin-office-blazer/skin-office-blazer-v03.prompt.json"
+      ]
+    },
+    {
+      "file": "05-skin-office-blazer/skin-office-blazer-v04.png",
+      "sha256": "0a66b06385e5886947a60471945dc0bdfecd1a1bc67a8fdcf08f8894479bddda",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.5",
+        "status": "PASS",
+        "notes": "Xám tweed 2 hàng nút + cà vạt len xanh lá — chất liệu len rất chi tiết."
+      },
+      "provenance_files": [
+        "05-skin-office-blazer/skin-office-blazer-v04.prompt.json"
+      ]
+    },
+    {
+      "file": "05-skin-office-blazer/skin-office-blazer-v05.png",
+      "sha256": "8907efd2073999f43f31966bf0ae4acef68693aebe2ca970b4e0d66e9480fb51",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.0",
+        "status": "PASS",
+        "notes": "Navy 2 hàng nút vàng + nơ kem, khăn túi kem. Đẹp nhưng gần v01/v03 về tông navy."
+      },
+      "provenance_files": [
+        "05-skin-office-blazer/skin-office-blazer-v05.prompt.json"
+      ]
+    },
+    {
+      "file": "05-skin-office-blazer/skin-office-blazer-v06.png",
+      "sha256": "6329b3621047930a6fbd1a2d427c944317c99a2d5b6cf5c39098501fb0e99157",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.5",
+        "status": "PASS",
+        "notes": "Vest xanh petrol + sơ mi trắng + cà vạt navy, túi nắp — tông mới."
+      },
+      "provenance_files": [
+        "05-skin-office-blazer/skin-office-blazer-v06.prompt.json"
+      ]
+    },
+    {
+      "file": "05-skin-office-blazer/skin-office-blazer-v07.png",
+      "sha256": "a846045d09ac02514e627547094016597e3ed412e990ef7c07b9c8c0265add61",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.5",
+        "status": "PASS",
+        "notes": "Vest caro xám than + cà vạt sage, khăn túi. Họa tiết vải rất chi tiết."
+      },
+      "provenance_files": [
+        "05-skin-office-blazer/skin-office-blazer-v07.prompt.json"
+      ]
+    },
+    {
+      "file": "05-skin-office-blazer/skin-office-blazer-v08.png",
+      "sha256": "c2c01c31bf4d016718acfe7bd5f64a8b7e6307409e17822fc25e1137bbe64969",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.5",
+        "status": "PASS",
+        "notes": "Xám xanh + nơ đỏ rượu, khăn túi kem — điểm nhấn màu tốt."
+      },
+      "provenance_files": [
+        "05-skin-office-blazer/skin-office-blazer-v08.prompt.json"
+      ]
+    },
+    {
+      "file": "05-skin-office-blazer/skin-office-blazer-v09.png",
+      "sha256": "964f72ae36b3a973c57d2a44f27d026fe039c00be9550c5df4948f755b64d8dc",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.0",
+        "status": "PASS",
+        "notes": "Navy viền kem, sơ mi mint, cà vạt navy."
+      },
+      "provenance_files": [
+        "05-skin-office-blazer/skin-office-blazer-v09.prompt.json"
+      ]
+    },
+    {
+      "file": "05-skin-office-blazer/skin-office-blazer-v10.png",
+      "sha256": "b8ada07debd570afaa4edd88755b4f4c778d9cb548c00d8841a4410b13257bfb",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.0",
+        "status": "PASS",
+        "notes": "Xám nhạt 2 hàng nút + cà vạt sọc xanh — lựa chọn sáng màu."
+      },
+      "provenance_files": [
+        "05-skin-office-blazer/skin-office-blazer-v10.prompt.json"
+      ]
+    },
+    {
+      "file": "06-skin-scholar-glasses/skin-scholar-glasses-v01.png",
+      "sha256": "498453dd80b33fc9dff1a69ea45cc2b24dbe65e0c4ef1e877c51640171ee48ec",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "status": "See Chat.md for latest review"
+      },
+      "provenance_files": [
+        "06-skin-scholar-glasses/skin-scholar-glasses-v01.prompt.json",
+        "06-skin-scholar-glasses/skin-scholar-glasses-v01.registration.json",
+        "06-skin-scholar-glasses/skin-scholar-glasses-v01.repair.json"
+      ]
+    },
+    {
+      "file": "06-skin-scholar-glasses/skin-scholar-glasses-v02.png",
+      "sha256": "6d7a2e631f09c0853c29f801b0f8a18e3582403c89bef27835def816aa20170c",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.0",
+        "status": "PASS",
+        "notes": "Kính gọng ngọc + sổ navy khóa vàng, ruy băng teal."
+      },
+      "provenance_files": [
+        "06-skin-scholar-glasses/skin-scholar-glasses-v02.prompt.json"
+      ]
+    },
+    {
+      "file": "06-skin-scholar-glasses/skin-scholar-glasses-v03.png",
+      "sha256": "c175b81c61da8a3c0895d3992f4324d730a7bfbbe9630cd73704a32710d2ca7b",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.0",
+        "status": "PASS",
+        "notes": "Kính đồng + sổ tím, đúng brief."
+      },
+      "provenance_files": [
+        "06-skin-scholar-glasses/skin-scholar-glasses-v03.prompt.json"
+      ]
+    },
+    {
+      "file": "06-skin-scholar-glasses/skin-scholar-glasses-v04.png",
+      "sha256": "e04f48d81c85c0237b3cb8c7fbd42e2924a8f53cf43767acda91fb57f4e3ffdd",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.0",
+        "status": "PASS",
+        "notes": "Kính navy + sổ tím nhạt. Cùng bố cục túi chéo với v01–v03."
+      },
+      "provenance_files": [
+        "06-skin-scholar-glasses/skin-scholar-glasses-v04.prompt.json"
+      ]
+    },
+    {
+      "file": "06-skin-scholar-glasses/skin-scholar-glasses-v05.png",
+      "sha256": "08ca1ce371ea1f333c364f68dd7eb38cac9eda903b378eb0c90e533b854e771f",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.0",
+        "status": "PASS",
+        "notes": "Kính bạc đính ngọc + sổ xanh rừng góc vàng. Sổ to hơn, rõ. Đáy sổ y≈464 hơi quá mép chân (≤455)."
+      },
+      "provenance_files": [
+        "06-skin-scholar-glasses/skin-scholar-glasses-v05.prompt.json"
+      ]
+    },
+    {
+      "file": "06-skin-scholar-glasses/skin-scholar-glasses-v06.png",
+      "sha256": "217cdf8acc2873dec8009a80428aca12baa46e01d5550798ff09e2c835d59073",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.5",
+        "status": "PASS",
+        "notes": "Kính đồi mồi + sổ tím mận khóa hoa vàng — đẹp và khác biệt nhất."
+      },
+      "provenance_files": [
+        "06-skin-scholar-glasses/skin-scholar-glasses-v06.prompt.json"
+      ]
+    },
+    {
+      "file": "06-skin-scholar-glasses/skin-scholar-glasses-v07.png",
+      "sha256": "1fdd0c5bd330fa12af894883b18e42df3b2a058130ff84c8abc836e550309b41",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.0",
+        "status": "PASS",
+        "notes": "Kính mint chỉ khâu + sổ navy gáy lò xo, biểu tượng cân công lý (hợp \"chính sách\")."
+      },
+      "provenance_files": [
+        "06-skin-scholar-glasses/skin-scholar-glasses-v07.prompt.json"
+      ]
+    },
+    {
+      "file": "06-skin-scholar-glasses/skin-scholar-glasses-v08.png",
+      "sha256": "1cdb28e66236e2ff5197f0a71b8adfcc8c3eb5eb54a088a685304d2f811dc0f2",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "status": "See Chat.md for latest review"
+      },
+      "provenance_files": [
+        "06-skin-scholar-glasses/skin-scholar-glasses-v08.prompt.json"
+      ]
+    },
+    {
+      "file": "06-skin-scholar-glasses/skin-scholar-glasses-v09.png",
+      "sha256": "20f29544c1438d229b6162fa15159c519f731b73d16f28b801b0efb9c52ca15b",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "status": "See Chat.md for latest review"
+      },
+      "provenance_files": [
+        "06-skin-scholar-glasses/skin-scholar-glasses-v09.prompt.json"
+      ]
+    },
+    {
+      "file": "06-skin-scholar-glasses/skin-scholar-glasses-v10.png",
+      "sha256": "3aab7120eb38444bec2aff23aa8fedce1b706816d91e57432d2f499a7f96a05b",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "status": "See Chat.md for latest review"
+      },
+      "provenance_files": [
+        "06-skin-scholar-glasses/skin-scholar-glasses-v10.prompt.json"
+      ]
+    },
+    {
+      "file": "07-skin-mentor-cape/skin-mentor-cape-v01.png",
+      "sha256": "c600f32c6d1741b678b944ba88f5f180530331723a927461fabcb924100aed35",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "status": "See Chat.md for latest review"
+      },
+      "provenance_files": [
+        "07-skin-mentor-cape/skin-mentor-cape-v01.prompt.json",
+        "07-skin-mentor-cape/skin-mentor-cape-v01.registration.json",
+        "07-skin-mentor-cape/skin-mentor-cape-v01.repair.json"
+      ]
+    },
+    {
+      "file": "07-skin-mentor-cape/skin-mentor-cape-v02.png",
+      "sha256": "d97085f70eafa785fb5c8dae12062ccb98a8e09e1a10d0ee6e618215a32fcd96",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "7.5",
+        "status": "PASS",
+        "notes": "Capelet xanh ngọc 2 lớp thêu lá bạc, sao bạc. Vẫn dạng choàng phía trước."
+      },
+      "provenance_files": [
+        "07-skin-mentor-cape/skin-mentor-cape-v02.prompt.json"
+      ]
+    },
+    {
+      "file": "07-skin-mentor-cape/skin-mentor-cape-v03.png",
+      "sha256": "197dd24e7ea297bd0a8a2f74bbbd6d44fa1be97ee32a0da33b9deaef25069efe",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "7.5",
+        "status": "PASS",
+        "notes": "Capelet 2 tông + tua bạc, xếp ly. Cùng hạn chế."
+      },
+      "provenance_files": [
+        "07-skin-mentor-cape/skin-mentor-cape-v03.prompt.json"
+      ]
+    },
+    {
+      "file": "07-skin-mentor-cape/skin-mentor-cape-v04.png",
+      "sha256": "c6d69d1ae6eff5352327cb022949fb4782ef04dbaa5e32d7ee2a6cb0cf28842b",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "7.5",
+        "status": "PASS",
+        "notes": "Ngọc đậm thêu sao nhỏ, viền bạc. Cùng hạn chế."
+      },
+      "provenance_files": [
+        "07-skin-mentor-cape/skin-mentor-cape-v04.prompt.json"
+      ]
+    },
+    {
+      "file": "07-skin-mentor-cape/skin-mentor-cape-v05.png",
+      "sha256": "25c17d8c569e7491bd3ea59e632c4332015d461e192696f58729d44438b5969c",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.0",
+        "status": "PASS",
+        "notes": "Ngọc sáng 2 lớp, vạt sau lưng ló ra 2 bên — gần \"bay sau vai\" hơn. Sao bạc rõ."
+      },
+      "provenance_files": [
+        "07-skin-mentor-cape/skin-mentor-cape-v05.prompt.json"
+      ]
+    },
+    {
+      "file": "07-skin-mentor-cape/skin-mentor-cape-v06.png",
+      "sha256": "a7a48e63a56472d33768e255fe1b799c651114aa95137db81c9ea9e7637740c9",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.0",
+        "status": "PASS",
+        "notes": "Xanh rừng nhung + chuỗi 3 sao bạc, vạt sau loe hai bên."
+      },
+      "provenance_files": [
+        "07-skin-mentor-cape/skin-mentor-cape-v06.prompt.json"
+      ]
+    },
+    {
+      "file": "07-skin-mentor-cape/skin-mentor-cape-v07.png",
+      "sha256": "b90bcc98eebb337996819841b8f5ab8cd0f5f9a4505c1cb99a4bdf00695bfb7e",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.0",
+        "status": "PASS",
+        "notes": "Mint họa tiết chòm sao, vạt sau teal đậm loe rộng. Ý tưởng \"chuyên gia/dẫn đường\" hay."
+      },
+      "provenance_files": [
+        "07-skin-mentor-cape/skin-mentor-cape-v07.prompt.json"
+      ]
+    },
+    {
+      "file": "07-skin-mentor-cape/skin-mentor-cape-v08.png",
+      "sha256": "073c19e1bb7bb2b7222954e49ad41145ba8a6e9b4a30e90702348fe1b27b04de",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.5",
+        "status": "PASS",
+        "notes": "Teal nhung bay ra sau 2 bên vai, chỉ còn cổ + sao phía trước — đúng nhất \"bay nhẹ sau vai\"."
+      },
+      "provenance_files": [
+        "07-skin-mentor-cape/skin-mentor-cape-v08.prompt.json"
+      ]
+    },
+    {
+      "file": "07-skin-mentor-cape/skin-mentor-cape-v09.png",
+      "sha256": "67e078246016afc52decabd4f36ce16093bc4faff6e1b53ba3a847a39f5ee837",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "7.5",
+        "status": "PASS",
+        "notes": "Choàng sage bay lệch phải theo gió, động tác đẹp; nhưng sage chìm vào thân."
+      },
+      "provenance_files": [
+        "07-skin-mentor-cape/skin-mentor-cape-v09.prompt.json"
+      ]
+    },
+    {
+      "file": "07-skin-mentor-cape/skin-mentor-cape-v10.png",
+      "sha256": "e8a1678edcddfcf90096de40cb3cb836f70ff8ad80ba91e60c1b0c8f2153212e",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.5",
+        "status": "PASS",
+        "notes": "Xanh rừng lót kem, thêu lá bạc, vạt bay sau vai cân đối."
+      },
+      "provenance_files": [
+        "07-skin-mentor-cape/skin-mentor-cape-v10.prompt.json"
+      ]
+    },
+    {
+      "file": "08-skin-ambassador-crown/skin-ambassador-crown-v01.png",
+      "sha256": "6c5b210bfded923e6d5b0903f556ca34e078832d148097b764e0b052908e1b54",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "status": "See Chat.md for latest review"
+      },
+      "provenance_files": [
+        "08-skin-ambassador-crown/skin-ambassador-crown-v01.prompt.json",
+        "08-skin-ambassador-crown/skin-ambassador-crown-v01.registration.json"
+      ]
+    },
+    {
+      "file": "08-skin-ambassador-crown/skin-ambassador-crown-v02.png",
+      "sha256": "db0c479329a1622befae97f16b9ced770f1e36ecd09b0ae000e7aaac04aa0626",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "status": "See Chat.md for latest review"
+      },
+      "provenance_files": [
+        "08-skin-ambassador-crown/skin-ambassador-crown-v02.prompt.json",
+        "08-skin-ambassador-crown/skin-ambassador-crown-v02.registration.json"
+      ]
+    },
+    {
+      "file": "08-skin-ambassador-crown/skin-ambassador-crown-v03.png",
+      "sha256": "ed17037ec0dc396ce207fae0673a2d41aa1d401f6d47633e7f070a5c1728850a",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "status": "See Chat.md for latest review"
+      },
+      "provenance_files": [
+        "08-skin-ambassador-crown/skin-ambassador-crown-v03.prompt.json",
+        "08-skin-ambassador-crown/skin-ambassador-crown-v03.registration.json"
+      ]
+    },
+    {
+      "file": "08-skin-ambassador-crown/skin-ambassador-crown-v04.png",
+      "sha256": "1db0131d17ee154ebb28d7681e01301dadca4880bc9bbf252a106f76718f86d0",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "status": "See Chat.md for latest review"
+      },
+      "provenance_files": [
+        "08-skin-ambassador-crown/skin-ambassador-crown-v04.prompt.json",
+        "08-skin-ambassador-crown/skin-ambassador-crown-v04.registration.json"
+      ]
+    },
+    {
+      "file": "08-skin-ambassador-crown/skin-ambassador-crown-v05.png",
+      "sha256": "1e9622682c187180726216689026226cc04c05dade2225643e28f82e269eb460",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.5",
+        "status": "PASS",
+        "notes": "Xanh rừng + vương miện cao nhiều đá — trông \"đại sứ\" nhất."
+      },
+      "provenance_files": [
+        "08-skin-ambassador-crown/skin-ambassador-crown-v05.prompt.json"
+      ]
+    },
+    {
+      "file": "08-skin-ambassador-crown/skin-ambassador-crown-v06.png",
+      "sha256": "668295c5867a36ddee48d12779e6b4a79aa363b6996273e59a4e65c3189d317f",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.5",
+        "status": "PASS",
+        "notes": "Phối kem/xanh, hoa văn hoa sen vàng, rất tinh xảo."
+      },
+      "provenance_files": [
+        "08-skin-ambassador-crown/skin-ambassador-crown-v06.prompt.json"
+      ]
+    },
+    {
+      "file": "08-skin-ambassador-crown/skin-ambassador-crown-v07.png",
+      "sha256": "2e34a042867bb942f553c6f509d5e131a5a53351c124d54dc7d5cfac8cde2b3f",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.0",
+        "status": "PASS",
+        "notes": "Teal + vương miện nguyệt quế mảnh. Hơi gần v03."
+      },
+      "provenance_files": [
+        "08-skin-ambassador-crown/skin-ambassador-crown-v07.prompt.json"
+      ]
+    },
+    {
+      "file": "08-skin-ambassador-crown/skin-ambassador-crown-v08.png",
+      "sha256": "672883c81e82eca22a83b3327197d4ec8684bc4dbec4d8fd26c438ffd646ce2a",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.0",
+        "status": "PASS",
+        "notes": "Lễ phục sage viền vàng, vương miện ngọc cao."
+      },
+      "provenance_files": [
+        "08-skin-ambassador-crown/skin-ambassador-crown-v08.prompt.json"
+      ]
+    },
+    {
+      "file": "08-skin-ambassador-crown/skin-ambassador-crown-v09.png",
+      "sha256": "a6d6df8357df3b8dd4afd4e722be83ae0d849a6983454450fd3b3a8a18da61fe",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.5",
+        "status": "PASS",
+        "notes": "Xanh rừng + nút ngọc, vương miện mảnh — thanh lịch."
+      },
+      "provenance_files": [
+        "08-skin-ambassador-crown/skin-ambassador-crown-v09.prompt.json"
+      ]
+    },
+    {
+      "file": "08-skin-ambassador-crown/skin-ambassador-crown-v10.png",
+      "sha256": "bf34ef05bf12a9a9f3363727fe4f0115f3ef1d65642db9b60dbae9ce3d79a0ec",
+      "final_status": "PASS (Claude final review; REVIEW_SUMMARY.md)",
+      "review": {
+        "score": "8.0",
+        "status": "PASS",
+        "notes": "Xanh rừng phối kem xếp lớp, rất cầu kỳ."
+      },
+      "provenance_files": [
+        "08-skin-ambassador-crown/skin-ambassador-crown-v10.prompt.json"
+      ]
+    }
+  ],
+  "selection": [
+    {
+      "filename": "skin-classic-default.png",
+      "source": "01-skin-classic-default/skin-classic-default-v08.png",
+      "variant": 8,
+      "reviewer": "Claude",
+      "selection_status": "approved-in-Chat.md",
+      "sha256": "7756af36e675bd8e04bdcbe396c9b6c8599e3fa6f7ddc79800d248a36c0e9a7d"
+    },
+    {
+      "filename": "skin-newbie-lanyard.png",
+      "source": "02-skin-newbie-lanyard/skin-newbie-lanyard-v01.png",
+      "variant": 1,
+      "reviewer": "Claude",
+      "selection_status": "approved-in-Chat.md",
+      "sha256": "6414d262360e135e7a7fc447b43aeb352bf9f4a6ee7b40aa441e9cac529f6008"
+    },
+    {
+      "filename": "skin-explorer-cap.png",
+      "source": "03-skin-explorer-cap/skin-explorer-cap-v08.png",
+      "variant": 8,
+      "reviewer": "Claude",
+      "selection_status": "approved-in-Chat.md",
+      "sha256": "31e7a128a941c09e2ef329f71f9fb6c457c7b01c417631eee729d892617bf8a9"
+    },
+    {
+      "filename": "skin-tech-hoodie.png",
+      "source": "04-skin-tech-hoodie/skin-tech-hoodie-v01.png",
+      "variant": 1,
+      "reviewer": "Claude",
+      "selection_status": "approved-in-Chat.md",
+      "sha256": "de62c974ddfa69e62e99fb8e0eacffe5e6da837b51a1b4993efab7e4ce00ad66"
+    },
+    {
+      "filename": "skin-office-blazer.png",
+      "source": "05-skin-office-blazer/skin-office-blazer-v01.png",
+      "variant": 1,
+      "reviewer": "Claude",
+      "selection_status": "approved-in-Chat.md",
+      "sha256": "9aebaa9029cd1bdaf5c15f063331a2a708da7ba65a05fa00c50e7c22bbcb8915"
+    },
+    {
+      "filename": "skin-scholar-glasses.png",
+      "source": "06-skin-scholar-glasses/skin-scholar-glasses-v06.png",
+      "variant": 6,
+      "reviewer": "Claude",
+      "selection_status": "approved-in-Chat.md",
+      "sha256": "217cdf8acc2873dec8009a80428aca12baa46e01d5550798ff09e2c835d59073"
+    },
+    {
+      "filename": "skin-mentor-cape.png",
+      "source": "07-skin-mentor-cape/skin-mentor-cape-v10.png",
+      "variant": 10,
+      "reviewer": "Claude",
+      "selection_status": "approved-in-Chat.md",
+      "sha256": "e8a1678edcddfcf90096de40cb3cb836f70ff8ad80ba91e60c1b0c8f2153212e"
+    },
+    {
+      "filename": "skin-ambassador-crown.png",
+      "source": "08-skin-ambassador-crown/skin-ambassador-crown-v05.png",
+      "variant": 5,
+      "reviewer": "Claude",
+      "selection_status": "approved-in-Chat.md",
+      "sha256": "1e9622682c187180726216689026226cc04c05dade2225643e28f82e269eb460"
+    }
+  ],
+  "limitations": [
+    "Aligned/reviewed on existing waving base only; evolution Level1-5 images unavailable."
+  ]
+}

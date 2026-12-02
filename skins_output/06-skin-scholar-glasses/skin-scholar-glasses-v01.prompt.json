@@ -1,0 +1,8 @@
+{
+  "name": "skin-scholar-glasses-v01.png",
+  "variant": "thin gold round glasses violet cloth notebook leaf seal",
+  "prompt": "Use case: stylized-concept. Make ONE distinct high-detail cute3D CLOTHING-ONLY transparent PNG variant. Generate ONLY floating accessories, with no character: thin gold round glasses violet cloth notebook leaf seal. Round eyeglass frames with transparent lens centers: left lens center x239 y235 right lens x315 y247 radius24, bridge x264..291 y240. Tiny policy notebook at lower right torso x338..391 y353..413 attached with shoulder strap, no hand. Everything else transparent.. Coordinates are normalized512x512, scale proportionally for larger output. Keep the specified positions and huge empty spaces; do not center-crop. The mascot is NOT to be drawn. No head, hooded green body, skin, cream face, hands, feet, sprout, mannequin, background, ground, text or watermarks. True clean transparent alpha. Soft rounded toy3D style, fabric weave, refined stitches, upper-left diffuse lighting. Front facing. 1024x1024 square framing: normalized512 coordinates scaled2x. Keep precise framing and large empty spaces. This is an overlay of accessories-only. Nothing in the face region x190..360 y200..305 except the eyeglasses for scholar category. No face, no eyes, no green hood, no mascot body, no leaf sprout. Eyeglasses lenses have no eyes or opaque face behind. Notebook is floating lower right with strap, not held by a hand.",
+  "source": "C:\\Users\\Gigabyte\\.codex\\generated_images\\01a23630-f439-75d0-b246-fe2c6b2b70ac\\exec-7eb31883-4929-45b4-92be-5bfa50f4d947.png",
+  "reference": null,
+  "status": "awaiting-Claude-review"
+}

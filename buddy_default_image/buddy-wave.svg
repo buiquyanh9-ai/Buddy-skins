@@ -1,0 +1,33 @@
+<svg class="buddy-art buddy-happy" data-buddy-rig="v2" data-buddy-id="buddy-wave" xmlns="http://www.w3.org/2000/svg" width="280" height="260" viewBox="0 0 280 260" role="img" aria-label="Buddy đang vui vẻ ">
+      <defs>
+        <linearGradient id="buddy-wave-body" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#d8f9cd"/><stop offset=".55" stop-color="#a7dbac"/><stop offset="1" stop-color="#79bb98"/></linearGradient>
+        <linearGradient id="buddy-wave-face" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffef6"/><stop offset="1" stop-color="#ecf5dc"/></linearGradient>
+        <linearGradient id="buddy-wave-leaf"><stop stop-color="#5caa78"/><stop offset="1" stop-color="#2f7860"/></linearGradient>
+      </defs>
+      <ellipse class="buddy-shadow" cx="137" cy="239" rx="66" ry="10" fill="#244b3e" opacity=".10"/>
+      <g class="buddy-character">
+        <g class="buddy-legs">
+          <g class="buddy-leg buddy-leg-left"><path d="M94 197c-15 2-25 15-19 24 6 8 25 7 38-7" fill="#86c3a0" stroke="#578e72" stroke-width="2"/></g>
+          <g class="buddy-leg buddy-leg-right"><path d="M160 197c16 2 27 15 21 24-6 8-25 7-38-7" fill="#86c3a0" stroke="#578e72" stroke-width="2"/></g>
+        </g>
+        <g class="buddy-arm buddy-arm-left buddy-left-hand"><path d="M80 139c-14-3-23 3-24 14-1 10 8 18 21 17" fill="#a3d7a9" stroke="#6aa487" stroke-width="2"/><path d="M61 146l-4 6 5 5" fill="none" stroke="#6aa487" stroke-width="2" stroke-linecap="round"/></g>
+        <g class="buddy-arm buddy-arm-right buddy-hand"><path d="M190 137c13-2 22 5 22 16 0 10-7 19-18 21-9 2-15-3-16-10-1-8 6-14 12-18" fill="#a8dbb0" stroke="#6aa487" stroke-width="2"/><path d="m202 163 5 5-2 4" fill="none" stroke="#6aa487" stroke-width="2" stroke-linecap="round"/></g>
+        <g class="buddy-body">
+          <path d="M59 129C56 80 87 57 131 57s77 24 76 72l-2 42c-1 33-25 49-71 49-47 0-72-17-73-49z" fill="url(#buddy-wave-body)" stroke="#6caa87" stroke-width="2.5"/>
+          <path d="M78 94c11-20 31-28 53-27" stroke="#f1ffe6" stroke-width="6" fill="none" opacity=".7" stroke-linecap="round"/>
+          <path d="M132 64c-2-14 5-24 10-29" stroke="#4f8f68" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <g class="buddy-leaf"><path d="M136 44c-9-20 4-34 27-30-2 20-12 32-27 30" fill="url(#buddy-wave-leaf)"/><path d="M137 42l18-19" stroke="#a6d599" stroke-width="2" fill="none" stroke-linecap="round"/></g>
+          <g class="buddy-face">
+            <rect x="77" y="91" width="112" height="81" rx="34" fill="url(#buddy-wave-face)" stroke="#8ab996" stroke-width="2"/>
+            <g class="buddy-gaze"><g class="buddy-eyes"><ellipse cx="107" cy="123" rx="6" ry="9" fill="#214f43"/><ellipse cx="156" cy="123" rx="6" ry="9" fill="#214f43"/><circle cx="109" cy="120" r="2" fill="#fff"/><circle cx="158" cy="120" r="2" fill="#fff"/></g></g>
+            <ellipse class="buddy-cheek buddy-cheek-left" cx="92" cy="142" rx="10" ry="5" fill="#efb7a1" opacity=".85"/>
+            <ellipse class="buddy-cheek buddy-cheek-right" cx="173" cy="142" rx="10" ry="5" fill="#efb7a1" opacity=".85"/>
+            <g class="buddy-mouth"><path d="M123 141q10 12 20 0" stroke="#31594a" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+            <path d="M120 188h25" stroke="#74ac84" stroke-width="3" stroke-linecap="round"/><circle cx="132" cy="188" r="5" fill="#f7df98"/>
+          </g>
+        </g>
+        <g class="buddy-gesture-arm"></g>
+        <g class="buddy-clap-foreground"></g>
+        <g class="buddy-accessories"></g>
+      </g>
+    </svg>

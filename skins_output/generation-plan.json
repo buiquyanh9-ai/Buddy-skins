@@ -1,0 +1,142 @@
+{
+  "mode": "built-in image_gen",
+  "canvas": 512,
+  "groups": [
+    [
+      "01-skin-classic-default",
+      "skin-classic-default",
+      "Minimal neck scarf only, neck band x170..365 y307..333 and tails no lower than395. Leave face fully empty.",
+      [
+        "jade woven side knot",
+        "mint silk sailor knot with ivory piping",
+        "sage triangular bandana with tiny leaf embroidery",
+        "emerald ribbed knit short scarf with rounded ends",
+        "pale celadon satin bow tie with jade center",
+        "forest green linen kerchief with scalloped hem",
+        "seafoam double-loop soft scarf with pearl button",
+        "white cotton neckerchief with green stitched edge",
+        "olive braided fabric neckband with small leaf clasp",
+        "teal folded cravat with tiny gold pin"
+      ]
+    ],
+    [
+      "02-skin-newbie-lanyard",
+      "skin-newbie-lanyard",
+      "Green and white employee polo shirt over torso x158..372 y306..426, asymmetric sleeve for raised left arm x125..177 y265..321 and lowered right arm x365..399 y321..385. Lanyard badge on chest. Do not cover face or feet.",
+      [
+        "white polo emerald collar green lanyard rounded ID badge",
+        "sage polo white collar mint lanyard square badge",
+        "emerald polo ivory placket woven white lanyard",
+        "white green raglan polo with leaf badge clip",
+        "mint pique polo dark jade collar striped lanyard",
+        "forest green polo ivory sleeves gold badge holder",
+        "ivory polo sage pocket teal retractable ID reel",
+        "jade striped polo cream collar small double ID card",
+        "pale green polo curved white panels woven ID strap",
+        "cream polo green cuff piping braided green lanyard"
+      ]
+    ],
+    [
+      "03-skin-explorer-cap",
+      "skin-explorer-cap",
+      "Blue baseball cap over head upper rim x165..378 y152..198, open sprout gap x265..342 y100..156. Backpack shoulder straps x163..198 and x340..367 y306..413, small backpack side pockets. Do not draw head, leaf, face or body.",
+      [
+        "sky blue canvas cap mint backpack straps tan buckles",
+        "navy cap pale blue visor orange backpack straps",
+        "denim cap cream stitched brim sage hiking pack",
+        "turquoise mesh cap navy backpack padded straps",
+        "cobalt cap small leaf patch light gray hiking straps",
+        "powder blue cap navy piping mustard pack straps",
+        "petrol blue corduroy cap tan leather backpack straps",
+        "blue white panel cap teal outdoor backpack straps",
+        "slate blue cap silver clasp moss hiking straps",
+        "royal blue soft cap ivory seams terracotta backpack"
+      ]
+    ],
+    [
+      "04-skin-tech-hoodie",
+      "skin-tech-hoodie",
+      "Technology hoodie on torso x158..373 y306..427, asymmetrical raised left sleeve x124..177 y265..322, lowered right sleeve x366..400 y321..385. Hood behind neckline, over-ear headphones resting around collar below face y308..353. Face and leaf empty.",
+      [
+        "indigo hoodie cyan lining silver headphones",
+        "lavender hoodie violet drawstrings mint headphones",
+        "deep violet zip hoodie turquoise seam accents",
+        "periwinkle hoodie cream pocket navy headphones",
+        "navy hoodie purple hood lining metallic blue headphones",
+        "soft lilac hoodie small cyan circuit embroidery",
+        "blue purple color block hoodie white headphones",
+        "dark plum hoodie lime stitch accents charcoal headphones",
+        "dusty blue knit hoodie lilac headphone cushions",
+        "violet tech fabric hoodie ice blue zipper silver headphones"
+      ]
+    ],
+    [
+      "05-skin-office-blazer",
+      "skin-office-blazer",
+      "Professional blazer torso x158..373 y306..427 with asymmetrical sleeves matching raised left arm x124..177 y265..321 and right lowered arm x365..400 y321..385, shirt collar and tie below face. No face pixels or feet.",
+      [
+        "navy single button blazer ivory shirt emerald tie",
+        "charcoal double breasted blazer mint bow tie",
+        "midnight blue blazer pale blue shirt silver tie",
+        "slate gray textured blazer jade knit tie",
+        "navy shawl collar blazer ivory bow tie",
+        "deep teal blazer white shirt dark navy tie",
+        "graphite windowpane blazer cream shirt sage tie",
+        "steel blue blazer cream collar burgundy bow tie",
+        "dark navy piped blazer pale green shirt pearl tie pin",
+        "smoke gray blazer white shirt blue striped tie"
+      ]
+    ],
+    [
+      "06-skin-scholar-glasses",
+      "skin-scholar-glasses",
+      "Round eyeglass frames with transparent lens centers: left lens center x239 y235 right lens x315 y247 radius24, bridge x264..291 y240. Tiny policy notebook at lower right torso x338..391 y353..413 attached with shoulder strap, no hand. Everything else transparent.",
+      [
+        "thin gold round glasses violet cloth notebook leaf seal",
+        "jade translucent round frames navy leather notebook",
+        "bronze round glasses teal notebook ribbon bookmark",
+        "navy acetate round frames lavender policy notebook",
+        "silver wire round spectacles emerald embossed notebook",
+        "tortoiseshell round frames plum notebook gold clasp",
+        "mint round frames dark blue spiral policy journal",
+        "champagne wire glasses violet notebook mint strap",
+        "dark teal round glasses sage notebook brass corner caps",
+        "smoky purple round frames royal blue journal silver leaf"
+      ]
+    ],
+    [
+      "07-skin-mentor-cape",
+      "skin-mentor-cape",
+      "Teal expert cape behind shoulders, side drapes x122..173 y310..432 and x367..419 y310..437. Central torso and face fully transparent except a slim collar y309..328 and silver star chest brooch x282 y335. Open front cape must not cover body center. No body parts.",
+      [
+        "jade velvet cape silver five point star leaf clasp",
+        "emerald satin cape pale mint lining silver star",
+        "seafoam woven cape dark teal hem silver star pin",
+        "deep teal cape ivory embroidered edge star medallion",
+        "turquoise cape softly scalloped hem silver star brooch",
+        "forest jade cape pale green piping double star clasp",
+        "mint cape silver constellation stitching star badge",
+        "petrol teal cape light aqua lining polished star",
+        "sage cape subtle leaf embroidery silver star shield",
+        "rich emerald cape satin folds pearl silver star clasp"
+      ]
+    ],
+    [
+      "08-skin-ambassador-crown",
+      "skin-ambassador-crown",
+      "Small gold emerald-leaf crown x202..356 y153..198 with open sprout gap x265..342 y100..153. Formal robe torso x159..373 y307..427 with raised left sleeve x124..177 y265..321 right sleeve x365..400 y321..385, gold trim. Face and leaf transparent, no skin or body.",
+      [
+        "gold leaf crown emerald velvet ceremonial robe",
+        "small brushed gold crown ivory robe emerald trim",
+        "gold laurel crown deep jade robe satin gold sash",
+        "rose gold leaf crown mint robe golden embroidered edge",
+        "antique gold emerald crown forest green formal robe",
+        "polished gold crown white brocade robe jade lapels",
+        "gold twig crown teal robe gold buttons and hem",
+        "gold emerald cabochon crown sage robe cream lining",
+        "delicate gold laurel crown navy green robe gold piping",
+        "gold leaf tiara rich emerald robe ivory stole gold trim"
+      ]
+    ]
+  ]
+}

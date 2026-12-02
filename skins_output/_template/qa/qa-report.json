@@ -1,0 +1,3105 @@
+{
+  "scope": "Eight numbered category folders; source PNGs read only",
+  "required_per_category": 10,
+  "categories": [
+    {
+      "folder": "01-skin-classic-default",
+      "count": 10,
+      "count_pass": true,
+      "assets": [
+        {
+          "file": "01-skin-classic-default/skin-classic-default-v01.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 96.5328,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 230,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            163,
+            308,
+            359,
+            395
+          ],
+          "alpha_ge8_bbox": [
+            163,
+            308,
+            359,
+            395
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "92355fbda2dc6f304152bf7d8cc2e36d80ab26f394638b2453b916b9eb55db0b",
+          "rgba_sha256": "a14a10647f933f3d0eeb59d0269aa6bb6f89ed52e78aa651e5a14e26cd63d3b7",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "01-skin-classic-default/skin-classic-default-v02.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 95.5318,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 284,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            148,
+            304,
+            364,
+            408
+          ],
+          "alpha_ge8_bbox": [
+            148,
+            304,
+            364,
+            408
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "bc43a4003e36b1774101040a5a0701c4821b3e8ad6f7fb8dad92fa5f314250da",
+          "rgba_sha256": "1c35a97f72185f2e4dc6d1196b8c0fe9d0ba5ba866fc02d7cfe44823d3e6d4ab",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "01-skin-classic-default/skin-classic-default-v03.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 94.2837,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 348,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            150,
+            297,
+            396,
+            413
+          ],
+          "alpha_ge8_bbox": [
+            150,
+            297,
+            396,
+            413
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "ab059750e89208ca4325dd0f41e8dd2f251a52e2d704e800578fa60b7ce47139",
+          "rgba_sha256": "789c0bd004c49b52f401bb28c6662ca7b96f9e0f4b8483bac75e9ca7819e9fbf",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "01-skin-classic-default/skin-classic-default-v04.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 94.2745,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 268,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            164,
+            296,
+            347,
+            407
+          ],
+          "alpha_ge8_bbox": [
+            164,
+            296,
+            347,
+            407
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "9350ea56497562b40fd09b2f96e7cd986f52d5a3dcdf0fb337f90888ee02f254",
+          "rgba_sha256": "59b7919a256daff36a6a0b85532ff651cc4d10d9b8b1b6d48b0c3db956004f3b",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "01-skin-classic-default/skin-classic-default-v05.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 96.0815,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 240,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            154,
+            294,
+            357,
+            380
+          ],
+          "alpha_ge8_bbox": [
+            154,
+            294,
+            357,
+            380
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "940d2ac26c15597445532eaa54a4829e2a84091a2f29315e1431ac11651dcad1",
+          "rgba_sha256": "f9ce87e70844dd5d5a05ac8d13040917403ca160e69a80c24c767b75ff4cb7e8",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "01-skin-classic-default/skin-classic-default-v06.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 95.3167,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 266,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            156,
+            306,
+            356,
+            407
+          ],
+          "alpha_ge8_bbox": [
+            156,
+            306,
+            356,
+            407
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "f79f43083a581234127a6266f89cab8586b7bd2bb8b9a9f488dfd936e053feb2",
+          "rgba_sha256": "b2c47857e7c670263bf3150d113312685ccd19ad34c8b470ca3e1623deab58ab",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "01-skin-classic-default/skin-classic-default-v07.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 95.8416,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 308,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            162,
+            303,
+            350,
+            396
+          ],
+          "alpha_ge8_bbox": [
+            162,
+            303,
+            350,
+            396
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "9264681ce578006b753fc0f2abaa2438c49aa8c047fd9c3d3d90b258183d11ae",
+          "rgba_sha256": "23ae9465066d775882f0f44dc1bf8880b6fe04aa61ad7e87ba9a859b378f0935",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "01-skin-classic-default/skin-classic-default-v08.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 95.248,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 278,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            155,
+            305,
+            358,
+            412
+          ],
+          "alpha_ge8_bbox": [
+            155,
+            305,
+            358,
+            412
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "7756af36e675bd8e04bdcbe396c9b6c8599e3fa6f7ddc79800d248a36c0e9a7d",
+          "rgba_sha256": "f6f504d9af124a65ca18faa95c9a352a10f71d52cc17aec27d6bc5a1fbd83da7",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 63
+        },
+        {
+          "file": "01-skin-classic-default/skin-classic-default-v09.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 93.7862,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 316,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            138,
+            291,
+            367,
+            404
+          ],
+          "alpha_ge8_bbox": [
+            138,
+            291,
+            367,
+            404
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "2c2394e379e54ec7c5ae24365e1b4216f582dc7dda25645b81dd8b44ca2f058c",
+          "rgba_sha256": "8a1c0a5ad68ef3679e032243f9c495484142880427855c4cc299b8e150f258cc",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "01-skin-classic-default/skin-classic-default-v10.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 96.8086,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 198,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            160,
+            299,
+            353,
+            395
+          ],
+          "alpha_ge8_bbox": [
+            160,
+            299,
+            353,
+            395
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "35c6db297a848dce375245ae81e175561fd7a0c8f06a4531827a4da3b9487db7",
+          "rgba_sha256": "247fb769d9263ee1dab14236baad548c37e94d275825ae1f7a796755a55ed477",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        }
+      ]
+    },
+    {
+      "folder": "02-skin-newbie-lanyard",
+      "count": 10,
+      "count_pass": true,
+      "assets": [
+        {
+          "file": "02-skin-newbie-lanyard/skin-newbie-lanyard-v01.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 89.3719,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 423,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 8,
+          "alpha_bbox": [
+            127,
+            263,
+            398,
+            428
+          ],
+          "alpha_ge8_bbox": [
+            127,
+            263,
+            398,
+            428
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "6414d262360e135e7a7fc447b43aeb352bf9f4a6ee7b40aa441e9cac529f6008",
+          "rgba_sha256": "726d90c084acd5a531047033b7deaa6a1770749b881250f517f024f1eb383104",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 10
+        },
+        {
+          "file": "02-skin-newbie-lanyard/skin-newbie-lanyard-v02.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 88.842,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 356,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            122,
+            258,
+            399,
+            429
+          ],
+          "alpha_ge8_bbox": [
+            122,
+            258,
+            399,
+            429
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "e5f0add7108b48c4dac94551b6c8f033b75a00fc64079b9cedd23d63e571c24b",
+          "rgba_sha256": "65992e43873c1d2df694e1b5d08f5db449fc13c2e8cc8f1a604450cf2af7519e",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 54
+        },
+        {
+          "file": "02-skin-newbie-lanyard/skin-newbie-lanyard-v03.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 87.9719,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 337,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 16,
+          "alpha_bbox": [
+            125,
+            260,
+            400,
+            439
+          ],
+          "alpha_ge8_bbox": [
+            125,
+            260,
+            400,
+            439
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "08960236a0e3c3e68bcdab8276baf98ca8b088bbfcbfc1ac0c15bcdba01b9d59",
+          "rgba_sha256": "c20cd7a4644a699fddacb64205270e20b8e4c6d476e4c42de8404e9fdb152c3d",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 5
+        },
+        {
+          "file": "02-skin-newbie-lanyard/skin-newbie-lanyard-v04.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 88.5887,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 330,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            123,
+            260,
+            399,
+            432
+          ],
+          "alpha_ge8_bbox": [
+            123,
+            260,
+            399,
+            432
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "58cc33bb522eeb462e1f04285b2d1110e1b88b42ca33bda62b89648f056f0e62",
+          "rgba_sha256": "f1a10b990983e85b0488d79b79e93280d960ea74b63633eaaaff034c26ab8ed7",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 7
+        },
+        {
+          "file": "02-skin-newbie-lanyard/skin-newbie-lanyard-v05.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 87.7609,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 351,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 9,
+          "alpha_bbox": [
+            125,
+            261,
+            400,
+            441
+          ],
+          "alpha_ge8_bbox": [
+            125,
+            261,
+            400,
+            441
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "ee38c31765279aa4e2d4da7d00695a663dadbb501de07a35f3e726bcfccab641",
+          "rgba_sha256": "88c49a8d736a546e9b9a4aace7aeec163552bdfce99dcc2661c3c9ba07dbc7c7",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 22
+        },
+        {
+          "file": "02-skin-newbie-lanyard/skin-newbie-lanyard-v06.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 88.4407,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 315,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 6,
+          "alpha_bbox": [
+            123,
+            261,
+            402,
+            432
+          ],
+          "alpha_ge8_bbox": [
+            123,
+            261,
+            402,
+            432
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "221ff9b164b493c5896f35cfa81267467c1b8e0120dd67e962ce13625e90b3e9",
+          "rgba_sha256": "45b19f9f15366b4e81c8c0d1e5d8e9b4828e6bd1ac5158e9de519d0ae16a41ca",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "02-skin-newbie-lanyard/skin-newbie-lanyard-v07.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 88.3663,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 326,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 10,
+          "alpha_bbox": [
+            124,
+            260,
+            401,
+            433
+          ],
+          "alpha_ge8_bbox": [
+            124,
+            260,
+            401,
+            433
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "86db53fdb1b38172f495b42fc33ab20d78f826d74f68a8a93a785dc198f7e651",
+          "rgba_sha256": "9b778505cd28950e9602bbd1b286b7e871362041634b94a61c2cdc2fdb92451c",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 11
+        },
+        {
+          "file": "02-skin-newbie-lanyard/skin-newbie-lanyard-v08.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 88.6349,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 293,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            124,
+            259,
+            400,
+            429
+          ],
+          "alpha_ge8_bbox": [
+            124,
+            259,
+            400,
+            429
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "a019ee0973e8586f0979a5d3ce6d2542ac8fadaac3e8fb821cfff8a6430ceba5",
+          "rgba_sha256": "bc1ef3282386f50ffe33411f3c8d3bd999ff78c75474dcb301c7dc9d90a116a2",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 54
+        },
+        {
+          "file": "02-skin-newbie-lanyard/skin-newbie-lanyard-v09.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 87.7884,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 316,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            124,
+            260,
+            399,
+            441
+          ],
+          "alpha_ge8_bbox": [
+            124,
+            260,
+            399,
+            441
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "9a9b185a271cd298ba88c319af75ac13cce282ef1360090b501d5b0abfc26c3b",
+          "rgba_sha256": "4ef271b9380dfcd43c6ac94657723c0c69193d909d2e427a88bbf8e353a35716",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "02-skin-newbie-lanyard/skin-newbie-lanyard-v10.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 88.8412,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 362,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 15,
+          "alpha_bbox": [
+            125,
+            261,
+            400,
+            428
+          ],
+          "alpha_ge8_bbox": [
+            125,
+            261,
+            400,
+            428
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "9120707cb3b23fd5061828f9497d822e0b8fa1698607c6d0d247eb04746d01ca",
+          "rgba_sha256": "810f1afb397b48c7bf46354646be7b688fb47ab8804546e8a08111cee61216da",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 14
+        }
+      ]
+    },
+    {
+      "folder": "03-skin-explorer-cap",
+      "count": 10,
+      "count_pass": true,
+      "assets": [
+        {
+          "file": "03-skin-explorer-cap/skin-explorer-cap-v01.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 94.8666,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 442,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            156,
+            123,
+            382,
+            419
+          ],
+          "alpha_ge8_bbox": [
+            156,
+            123,
+            382,
+            419
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "5ffbebd0e04e73295ea0cbae9698633f05e9c56fc06515263acf7a60f39618b6",
+          "rgba_sha256": "1cfde2befe2d0566c027cc46bd58188b8d1cc4e947ee3c0f0e889c764ab0cb37",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "03-skin-explorer-cap/skin-explorer-cap-v02.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 92.0883,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 499,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 232,
+          "alpha_bbox": [
+            128,
+            119,
+            411,
+            424
+          ],
+          "alpha_ge8_bbox": [
+            128,
+            119,
+            411,
+            424
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "d0f542e4cbbc8fdf6ee924e288381ded2de3f8483e2f0467d284fd07db817cf8",
+          "rgba_sha256": "b90580d76f6e395385eba200c79d7880ff32f519b0ea81ce5f26a167e4e4fd77",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "03-skin-explorer-cap/skin-explorer-cap-v03.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 92.8703,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 544,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 5,
+          "alpha_bbox": [
+            129,
+            121,
+            407,
+            422
+          ],
+          "alpha_ge8_bbox": [
+            129,
+            121,
+            407,
+            422
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "3f8cbc54ae43ed1793af45967b658cf3065333ba7d3fecf291844adf506077d8",
+          "rgba_sha256": "f976a262feeb650aa192cd72095e412ecc821e82f8b226b9cb95e1a2d2b72529",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "03-skin-explorer-cap/skin-explorer-cap-v04.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 90.823,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 1861,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 73,
+          "alpha_bbox": [
+            119,
+            110,
+            413,
+            450
+          ],
+          "alpha_ge8_bbox": [
+            119,
+            110,
+            413,
+            450
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "aeb067b7b0635cdbed6670405595152a44a2f4397fb1f6661fdecfb6a14f0b44",
+          "rgba_sha256": "1b206b3e922b0200d2612ecd0dd0b9c9fbdde9877f9634e2fa7647e760d09331",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required",
+            "Large semi-transparent area; inspect ghost backdrop"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 337
+        },
+        {
+          "file": "03-skin-explorer-cap/skin-explorer-cap-v05.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 90.5201,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 478,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 4284,
+          "alpha_bbox": [
+            136,
+            110,
+            386,
+            422
+          ],
+          "alpha_ge8_bbox": [
+            136,
+            110,
+            386,
+            422
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "2c5f9e23d5e5330d9f7827707cfc856c9c1078c99143b6c964817b0537ac3f62",
+          "rgba_sha256": "18339ca22a9c745961e0e04ff8aecbabf183ba3a3ba9446a69407b4ceceb5242",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "03-skin-explorer-cap/skin-explorer-cap-v06.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 92.6319,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 518,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 242,
+          "alpha_bbox": [
+            136,
+            120,
+            401,
+            422
+          ],
+          "alpha_ge8_bbox": [
+            136,
+            120,
+            401,
+            422
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "fb03d4b2784f4f810f2d05e6738d1aa73df79603cf988218427c74231dce0407",
+          "rgba_sha256": "52d4808bac1069cc7b9db868e5034b169d86a48525c340f79f0ad02292418897",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "03-skin-explorer-cap/skin-explorer-cap-v07.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 93.0229,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 515,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 8,
+          "alpha_bbox": [
+            137,
+            118,
+            401,
+            428
+          ],
+          "alpha_ge8_bbox": [
+            137,
+            118,
+            401,
+            428
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "76ccc1c4231f5082d06e1f4a1f9500b560fda6e228713b8c423f431221edccca",
+          "rgba_sha256": "2310696022ba096432a117f305d34d898f219eff6b2092ab80a0502f836038c5",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "03-skin-explorer-cap/skin-explorer-cap-v08.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 93.0832,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 504,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 1056,
+          "alpha_bbox": [
+            144,
+            116,
+            400,
+            427
+          ],
+          "alpha_ge8_bbox": [
+            144,
+            116,
+            400,
+            427
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "31e7a128a941c09e2ef329f71f9fb6c457c7b01c417631eee729d892617bf8a9",
+          "rgba_sha256": "72b38ed4843526606dc05c007f34a821769a23667eb19327aeb8b726af12d657",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 3
+        },
+        {
+          "file": "03-skin-explorer-cap/skin-explorer-cap-v09.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 93.116,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 437,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 19,
+          "alpha_bbox": [
+            154,
+            110,
+            385,
+            422
+          ],
+          "alpha_ge8_bbox": [
+            154,
+            110,
+            385,
+            422
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "d14c2e4af46aced3d8eab6b0fd7cd22848e526eaaff136cb5a39dcc2bb57baca",
+          "rgba_sha256": "b1c6bf67f41ab2dd3fa62fd54c8c4d37975a0c3286ab23915c78f890378738a2",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "03-skin-explorer-cap/skin-explorer-cap-v10.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 93.0786,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 464,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 430,
+          "alpha_bbox": [
+            153,
+            110,
+            407,
+            421
+          ],
+          "alpha_ge8_bbox": [
+            153,
+            110,
+            407,
+            421
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "7bcbacc52fba7754534186ed14d8adbdd97b88db7ab1da5c6e0cb3e1e79e6ca6",
+          "rgba_sha256": "76a6f737ba0ff8db66e90c9e5ce023574ba95d20b844820e92e92a73e0a1f576",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        }
+      ]
+    },
+    {
+      "folder": "04-skin-tech-hoodie",
+      "count": 10,
+      "count_pass": true,
+      "assets": [
+        {
+          "file": "04-skin-tech-hoodie/skin-tech-hoodie-v01.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 88.311,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 302,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            125,
+            260,
+            400,
+            433
+          ],
+          "alpha_ge8_bbox": [
+            125,
+            260,
+            400,
+            433
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "de62c974ddfa69e62e99fb8e0eacffe5e6da837b51a1b4993efab7e4ce00ad66",
+          "rgba_sha256": "68fe593c6072f73ea8bcce131ed64662d6d63ce3d91dabadca29d1b810312e47",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "04-skin-tech-hoodie/skin-tech-hoodie-v02.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 87.859,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 315,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            123,
+            259,
+            401,
+            434
+          ],
+          "alpha_ge8_bbox": [
+            123,
+            259,
+            401,
+            434
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "6d44e91efd08775b298baa64d66952ecc452f1ea8ecba02e2756c22bf37796ae",
+          "rgba_sha256": "b070b683aa6a895b6d81fcfd9aa38f1790e644fabee3eaa533c37c891d1e5a7e",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "04-skin-tech-hoodie/skin-tech-hoodie-v03.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 87.3623,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 318,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 362,
+          "alpha_bbox": [
+            123,
+            259,
+            402,
+            434
+          ],
+          "alpha_ge8_bbox": [
+            123,
+            259,
+            402,
+            434
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "aad6ad6b7de5e34fd07aed99a6631dbfd503d4c9a2e44c9fd89500ae81df1f02",
+          "rgba_sha256": "5684646370373f292432e83b64ca860cf6dcbc96b93b8242e317a9fbcac05b8e",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "04-skin-tech-hoodie/skin-tech-hoodie-v04.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 87.4538,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 332,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            122,
+            259,
+            401,
+            440
+          ],
+          "alpha_ge8_bbox": [
+            122,
+            259,
+            401,
+            440
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "ee2b7f525d0fb3bba47b5615304759a26674d2ad41ecce331460c944fd842944",
+          "rgba_sha256": "a89f512e04ac0ba76ec7353f92324cbe3b5191f89463cbbd7308ea308594ef69",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 9
+        },
+        {
+          "file": "04-skin-tech-hoodie/skin-tech-hoodie-v05.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 87.2089,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 350,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 37,
+          "alpha_bbox": [
+            123,
+            258,
+            408,
+            437
+          ],
+          "alpha_ge8_bbox": [
+            123,
+            258,
+            408,
+            437
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "2d28297c24a280babe21064366d89749cc8828b8c2be2f5ac3357e04268517e5",
+          "rgba_sha256": "1e238b4bc02ab57228679edaa53c0b7974dcc3b276a2550f997c0b7bee3fa09b",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "04-skin-tech-hoodie/skin-tech-hoodie-v06.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 87.8189,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 326,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            122,
+            258,
+            400,
+            434
+          ],
+          "alpha_ge8_bbox": [
+            122,
+            258,
+            400,
+            434
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "f4d299ae49b6524ff610667b48b7d880e7ce7adce866ba73309e8903ac85e91d",
+          "rgba_sha256": "81224a266bac32963279035085c46e212e52168f2eed6412c3a67b53e4cd89eb",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "04-skin-tech-hoodie/skin-tech-hoodie-v07.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 87.6019,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 340,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            122,
+            258,
+            402,
+            436
+          ],
+          "alpha_ge8_bbox": [
+            122,
+            258,
+            402,
+            436
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "f341a3dfa41780ec597d88098d1ba547760973997403c7ce03cca8cec48f2b3e",
+          "rgba_sha256": "d4643151c508a12b73a12005372d7a4cdcb6dd738d255e7c579953c8da4a6c59",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 2
+        },
+        {
+          "file": "04-skin-tech-hoodie/skin-tech-hoodie-v08.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 84.5261,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 644,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 2256,
+          "alpha_bbox": [
+            123,
+            103,
+            400,
+            434
+          ],
+          "alpha_ge8_bbox": [
+            123,
+            103,
+            400,
+            434
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "798cddde7ebb0d0f07de9430758a3c76b973dbb5ea4244fc7da8ba3ebb5b12f2",
+          "rgba_sha256": "797dd4df53709421c90362bcdd12ff6ca6fb399c749fa64f65c77e728dd59fb6",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "04-skin-tech-hoodie/skin-tech-hoodie-v09.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 84.5364,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 646,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 3091,
+          "alpha_bbox": [
+            123,
+            134,
+            404,
+            444
+          ],
+          "alpha_ge8_bbox": [
+            123,
+            134,
+            404,
+            444
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "487c482c379c201f489042cb6a3930acecd72bac69f41d574ad07d12047f3cbb",
+          "rgba_sha256": "b73908343db74f175032f289237a9e649953d0f3661f821fa3e31aa4ad9f93b3",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "04-skin-tech-hoodie/skin-tech-hoodie-v10.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 86.4468,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 315,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            122,
+            259,
+            403,
+            453
+          ],
+          "alpha_ge8_bbox": [
+            122,
+            259,
+            403,
+            453
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "3c20e1b3a3aa287da5bf0426d46a6df9fc6368039e4df37f87da4162d237380e",
+          "rgba_sha256": "90e876e1bed9029779e2cf1fae7e8ade43896f1205aeb46b43ac99ab610592f0",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        }
+      ]
+    },
+    {
+      "folder": "05-skin-office-blazer",
+      "count": 10,
+      "count_pass": true,
+      "assets": [
+        {
+          "file": "05-skin-office-blazer/skin-office-blazer-v01.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 88.5818,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 345,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            126,
+            263,
+            404,
+            426
+          ],
+          "alpha_ge8_bbox": [
+            126,
+            263,
+            404,
+            426
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "9aebaa9029cd1bdaf5c15f063331a2a708da7ba65a05fa00c50e7c22bbcb8915",
+          "rgba_sha256": "a2a88643bb70926f55d741f59ee28bf94224bfa4038ef1d2b2f38dde69180f94",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 3
+        },
+        {
+          "file": "05-skin-office-blazer/skin-office-blazer-v02.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 88.1378,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 317,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 1,
+          "alpha_bbox": [
+            124,
+            262,
+            405,
+            427
+          ],
+          "alpha_ge8_bbox": [
+            124,
+            262,
+            405,
+            427
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "c6332b03a8c7c54f5547cea21b0e0340973430a91d36df6112049de0a35195c3",
+          "rgba_sha256": "5caa1a0da1b113997585c7f9b8add225ded04ef099123cf1cb253df1673bec6d",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 14
+        },
+        {
+          "file": "05-skin-office-blazer/skin-office-blazer-v03.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 88.2771,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 332,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 15,
+          "alpha_bbox": [
+            123,
+            261,
+            405,
+            427
+          ],
+          "alpha_ge8_bbox": [
+            123,
+            261,
+            405,
+            427
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "f5f40c94504433348449921d362ddcc424352be28b32b305aec856585b4aeb1b",
+          "rgba_sha256": "829084af64c8dda5c88035d6a6ce27b958494bf5a2bab9184592b5c58eda9b0a",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "05-skin-office-blazer/skin-office-blazer-v04.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 88.1451,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 309,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 22,
+          "alpha_bbox": [
+            123,
+            261,
+            405,
+            428
+          ],
+          "alpha_ge8_bbox": [
+            123,
+            261,
+            405,
+            428
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "0a66b06385e5886947a60471945dc0bdfecd1a1bc67a8fdcf08f8894479bddda",
+          "rgba_sha256": "584f57ee8cfc3384833dfdf8cb3a78d160df6497f420a9ba1cf3b3af7fad246c",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 18
+        },
+        {
+          "file": "05-skin-office-blazer/skin-office-blazer-v05.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 88.2141,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 302,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 10,
+          "alpha_bbox": [
+            123,
+            262,
+            405,
+            428
+          ],
+          "alpha_ge8_bbox": [
+            123,
+            262,
+            405,
+            428
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "8907efd2073999f43f31966bf0ae4acef68693aebe2ca970b4e0d66e9480fb51",
+          "rgba_sha256": "96778f2cade601b8bf2057446f20f14ebe523600e71a1bff5e99ccdfcdffa784",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 9
+        },
+        {
+          "file": "05-skin-office-blazer/skin-office-blazer-v06.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 88.2946,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 339,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 5,
+          "alpha_bbox": [
+            123,
+            261,
+            405,
+            427
+          ],
+          "alpha_ge8_bbox": [
+            123,
+            261,
+            405,
+            427
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "6329b3621047930a6fbd1a2d427c944317c99a2d5b6cf5c39098501fb0e99157",
+          "rgba_sha256": "219180dffe8a490b36667785264eb53464bc0e6779243ade5b16733f449599ba",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 11
+        },
+        {
+          "file": "05-skin-office-blazer/skin-office-blazer-v07.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 87.9932,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 329,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 5,
+          "alpha_bbox": [
+            123,
+            261,
+            405,
+            429
+          ],
+          "alpha_ge8_bbox": [
+            123,
+            261,
+            405,
+            429
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "a846045d09ac02514e627547094016597e3ed412e990ef7c07b9c8c0265add61",
+          "rgba_sha256": "8861405a01abe121af980b19ccb30f651376596a82230e7390bf609cf297b185",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "05-skin-office-blazer/skin-office-blazer-v08.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 88.3083,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 329,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            123,
+            261,
+            402,
+            427
+          ],
+          "alpha_ge8_bbox": [
+            123,
+            261,
+            402,
+            427
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "c2c01c31bf4d016718acfe7bd5f64a8b7e6307409e17822fc25e1137bbe64969",
+          "rgba_sha256": "d2143cc3fec4a10455dfb6aabcc73619047aa77e1da0668544eab6c1db0eea9f",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "05-skin-office-blazer/skin-office-blazer-v09.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 88.2355,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 333,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 1,
+          "alpha_bbox": [
+            123,
+            261,
+            403,
+            427
+          ],
+          "alpha_ge8_bbox": [
+            123,
+            261,
+            403,
+            427
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "964f72ae36b3a973c57d2a44f27d026fe039c00be9550c5df4948f755b64d8dc",
+          "rgba_sha256": "22eedd2b8092effddefa0390199d12468f4c7b1984fb4520d0c96453c18888b1",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 5
+        },
+        {
+          "file": "05-skin-office-blazer/skin-office-blazer-v10.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 88.1012,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 333,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 18,
+          "alpha_bbox": [
+            124,
+            260,
+            405,
+            428
+          ],
+          "alpha_ge8_bbox": [
+            124,
+            260,
+            405,
+            428
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "b8ada07debd570afaa4edd88755b4f4c778d9cb548c00d8841a4410b13257bfb",
+          "rgba_sha256": "de53ad8b704f5c79f472d71d1860abfb97574971f7313e67b710bef1a8ac783b",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 21
+        }
+      ]
+    },
+    {
+      "folder": "06-skin-scholar-glasses",
+      "count": 10,
+      "count_pass": true,
+      "assets": [
+        {
+          "file": "06-skin-scholar-glasses/skin-scholar-glasses-v01.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 97.2141,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 568,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 1901,
+          "alpha_bbox": [
+            165,
+            208,
+            391,
+            420
+          ],
+          "alpha_ge8_bbox": [
+            165,
+            208,
+            391,
+            420
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "498453dd80b33fc9dff1a69ea45cc2b24dbe65e0c4ef1e877c51640171ee48ec",
+          "rgba_sha256": "2fd293119f15ef553ffbca2af2fe4169535aee871285d2b93cab056294639351",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "06-skin-scholar-glasses/skin-scholar-glasses-v02.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 94.7289,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 606,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 3734,
+          "alpha_bbox": [
+            164,
+            205,
+            404,
+            456
+          ],
+          "alpha_ge8_bbox": [
+            164,
+            205,
+            404,
+            456
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "6d7a2e631f09c0853c29f801b0f8a18e3582403c89bef27835def816aa20170c",
+          "rgba_sha256": "237f2485314c475d70cb106096b877c47219ac0e8d47cdb590d9d7b546477e99",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "06-skin-scholar-glasses/skin-scholar-glasses-v03.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 95.4632,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 613,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 3117,
+          "alpha_bbox": [
+            162,
+            207,
+            399,
+            450
+          ],
+          "alpha_ge8_bbox": [
+            162,
+            207,
+            399,
+            450
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "c175b81c61da8a3c0895d3992f4324d730a7bfbbe9630cd73704a32710d2ca7b",
+          "rgba_sha256": "27f41c6531afee42aa90ebf9a6ed52c1c827e19a3fcd7160655134679e9963ec",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "06-skin-scholar-glasses/skin-scholar-glasses-v04.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 94.8753,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 578,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 3668,
+          "alpha_bbox": [
+            159,
+            203,
+            399,
+            451
+          ],
+          "alpha_ge8_bbox": [
+            159,
+            203,
+            399,
+            451
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "e04f48d81c85c0237b3cb8c7fbd42e2924a8f53cf43767acda91fb57f4e3ffdd",
+          "rgba_sha256": "fcd55b598961d1b4946a151986ed827c15b6e9b391b7cbb4b687f0f19897881d",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "06-skin-scholar-glasses/skin-scholar-glasses-v05.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 95.1,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 656,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 2573,
+          "alpha_bbox": [
+            162,
+            206,
+            404,
+            464
+          ],
+          "alpha_ge8_bbox": [
+            162,
+            206,
+            404,
+            464
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "08ca1ce371ea1f333c364f68dd7eb38cac9eda903b378eb0c90e533b854e771f",
+          "rgba_sha256": "bb23a84dedae0d5102b34a412b3f46905d1ae2553cf0e7cbde576587dea4c7dd",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "06-skin-scholar-glasses/skin-scholar-glasses-v06.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 95.0584,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 594,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 3808,
+          "alpha_bbox": [
+            161,
+            205,
+            402,
+            446
+          ],
+          "alpha_ge8_bbox": [
+            161,
+            205,
+            402,
+            446
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "217cdf8acc2873dec8009a80428aca12baa46e01d5550798ff09e2c835d59073",
+          "rgba_sha256": "e59ee4717c6db685e387b19d06fcc2babc0a453010ca4b5d1b6a4226ade02da8",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "06-skin-scholar-glasses/skin-scholar-glasses-v07.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 94.7678,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 594,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 3802,
+          "alpha_bbox": [
+            162,
+            205,
+            404,
+            454
+          ],
+          "alpha_ge8_bbox": [
+            162,
+            205,
+            404,
+            454
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "1fdd0c5bd330fa12af894883b18e42df3b2a058130ff84c8abc836e550309b41",
+          "rgba_sha256": "16d8a4accbe67d87cc4137b8ca0d6cfce419492710f555852f97b822b2c5b47f",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "06-skin-scholar-glasses/skin-scholar-glasses-v08.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 95.6375,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 686,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 3218,
+          "alpha_bbox": [
+            188,
+            206,
+            358,
+            436
+          ],
+          "alpha_ge8_bbox": [
+            188,
+            206,
+            358,
+            436
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "1cdb28e66236e2ff5197f0a71b8adfcc8c3eb5eb54a088a685304d2f811dc0f2",
+          "rgba_sha256": "bfdf64b7518456dcfcda0dde2c0e364c8b243bbecfb1c5518ec4779e128b05d4",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "06-skin-scholar-glasses/skin-scholar-glasses-v09.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 94.5332,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 532,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 3368,
+          "alpha_bbox": [
+            127,
+            206,
+            360,
+            407
+          ],
+          "alpha_ge8_bbox": [
+            127,
+            206,
+            360,
+            407
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "20f29544c1438d229b6162fa15159c519f731b73d16f28b801b0efb9c52ca15b",
+          "rgba_sha256": "2e328659171c53e7266310df5c61b02044ce3c11b1922319bd7dcf49d8afaddc",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "06-skin-scholar-glasses/skin-scholar-glasses-v10.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 93.1534,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 678,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 2813,
+          "alpha_bbox": [
+            149,
+            205,
+            360,
+            430
+          ],
+          "alpha_ge8_bbox": [
+            149,
+            205,
+            360,
+            430
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "3aab7120eb38444bec2aff23aa8fedce1b706816d91e57432d2f499a7f96a05b",
+          "rgba_sha256": "dbd0ea63979f6b6b404f60f17eec1ea2164a0de0f5422e38c0d8bd8e160f4503",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        }
+      ]
+    },
+    {
+      "folder": "07-skin-mentor-cape",
+      "count": 10,
+      "count_pass": true,
+      "assets": [
+        {
+          "file": "07-skin-mentor-cape/skin-mentor-cape-v01.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 93.066,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 377,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            120,
+            307,
+            410,
+            438
+          ],
+          "alpha_ge8_bbox": [
+            120,
+            307,
+            410,
+            438
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "c600f32c6d1741b678b944ba88f5f180530331723a927461fabcb924100aed35",
+          "rgba_sha256": "4b04d6a435ef6eb731af0703c395a45aecac1d99c718ef8b8786c12c984716ca",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "07-skin-mentor-cape/skin-mentor-cape-v02.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 90.9813,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 438,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            83,
+            308,
+            445,
+            441
+          ],
+          "alpha_ge8_bbox": [
+            83,
+            308,
+            445,
+            441
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "d97085f70eafa785fb5c8dae12062ccb98a8e09e1a10d0ee6e618215a32fcd96",
+          "rgba_sha256": "64e81097648d8ec6d8ee07f6dcd9a569f4fe3668f4a0d5f4870903fc4913cf00",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "07-skin-mentor-cape/skin-mentor-cape-v03.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 90.0761,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 478,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            75,
+            305,
+            460,
+            442
+          ],
+          "alpha_ge8_bbox": [
+            75,
+            305,
+            460,
+            442
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "197dd24e7ea297bd0a8a2f74bbbd6d44fa1be97ee32a0da33b9deaef25069efe",
+          "rgba_sha256": "f93fb2e81522d4d3b126b878a813f9dec8dabfd5f8885a6eccfd304e6de04945",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 2
+        },
+        {
+          "file": "07-skin-mentor-cape/skin-mentor-cape-v04.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 91.8495,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 399,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            106,
+            307,
+            419,
+            441
+          ],
+          "alpha_ge8_bbox": [
+            106,
+            307,
+            419,
+            441
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "c6d69d1ae6eff5352327cb022949fb4782ef04dbaa5e32d7ee2a6cb0cf28842b",
+          "rgba_sha256": "73748179a0a8072aa2e3462e74a5ab121da0778955b58b737caf038a246e0669",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "07-skin-mentor-cape/skin-mentor-cape-v05.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 90.9683,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 403,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            82,
+            309,
+            442,
+            442
+          ],
+          "alpha_ge8_bbox": [
+            82,
+            309,
+            442,
+            442
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "25c17d8c569e7491bd3ea59e632c4332015d461e192696f58729d44438b5969c",
+          "rgba_sha256": "b802a6909ec283bcbc12ed6c232f23d2c8eb10072bcf202bae7b27570993214f",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 1
+        },
+        {
+          "file": "07-skin-mentor-cape/skin-mentor-cape-v06.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 90.7166,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 450,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            76,
+            308,
+            438,
+            441
+          ],
+          "alpha_ge8_bbox": [
+            76,
+            308,
+            438,
+            441
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "a7a48e63a56472d33768e255fe1b799c651114aa95137db81c9ea9e7637740c9",
+          "rgba_sha256": "0e72f704b04b1b8d0c41ac39df47ac486a941b8e5205c72583d8539895690fca",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "07-skin-mentor-cape/skin-mentor-cape-v07.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 90.0169,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 434,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            82,
+            305,
+            447,
+            446
+          ],
+          "alpha_ge8_bbox": [
+            82,
+            305,
+            447,
+            446
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "b90bcc98eebb337996819841b8f5ab8cd0f5f9a4505c1cb99a4bdf00695bfb7e",
+          "rgba_sha256": "214127f5f989c56f9f124bfda55f1da03b49aa4b6319b15019b51d9a7e13c011",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "07-skin-mentor-cape/skin-mentor-cape-v08.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 92.9951,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 495,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            58,
+            308,
+            455,
+            445
+          ],
+          "alpha_ge8_bbox": [
+            58,
+            308,
+            455,
+            445
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "073c19e1bb7bb2b7222954e49ad41145ba8a6e9b4a30e90702348fe1b27b04de",
+          "rgba_sha256": "ee78c36fc41930174e3dbff44344d759cf2a99ffbac5331a5cb61f7f8b9d4799",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "07-skin-mentor-cape/skin-mentor-cape-v09.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 94.8246,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 449,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            134,
+            308,
+            493,
+            437
+          ],
+          "alpha_ge8_bbox": [
+            134,
+            308,
+            493,
+            437
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "67e078246016afc52decabd4f36ce16093bc4faff6e1b53ba3a847a39f5ee837",
+          "rgba_sha256": "8df50505561134d6416dfba56aa0d55f3415042248e40ea7f1ded9ee854f721d",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 3
+        },
+        {
+          "file": "07-skin-mentor-cape/skin-mentor-cape-v10.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 92.9993,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 464,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 0,
+          "alpha_bbox": [
+            93,
+            306,
+            434,
+            463
+          ],
+          "alpha_ge8_bbox": [
+            93,
+            306,
+            434,
+            463
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "e8a1678edcddfcf90096de40cb3cb836f70ff8ad80ba91e60c1b0c8f2153212e",
+          "rgba_sha256": "22c7525c6304a9a0bfe88ac4ad81692d36852735d6649bc26c6114d42d30292f",
+          "technical_pass": true,
+          "warnings": [],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        }
+      ]
+    },
+    {
+      "folder": "08-skin-ambassador-crown",
+      "count": 10,
+      "count_pass": true,
+      "assets": [
+        {
+          "file": "08-skin-ambassador-crown/skin-ambassador-crown-v01.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 87.5175,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 501,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 22,
+          "alpha_bbox": [
+            122,
+            137,
+            403,
+            428
+          ],
+          "alpha_ge8_bbox": [
+            122,
+            137,
+            403,
+            428
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "6c5b210bfded923e6d5b0903f556ca34e078832d148097b764e0b052908e1b54",
+          "rgba_sha256": "0ef5dc5efd37d7bf8536437ddb1032fd09b62a3be657fc13cb009fb5a992075a",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "08-skin-ambassador-crown/skin-ambassador-crown-v02.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 86.8988,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 529,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 50,
+          "alpha_bbox": [
+            119,
+            137,
+            406,
+            430
+          ],
+          "alpha_ge8_bbox": [
+            119,
+            137,
+            406,
+            430
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "db0c479329a1622befae97f16b9ced770f1e36ecd09b0ae000e7aaac04aa0626",
+          "rgba_sha256": "22c096f10d5d14ffb47baa2913c162dd09f5af65d6a0652bf677b39fbff4c476",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 1
+        },
+        {
+          "file": "08-skin-ambassador-crown/skin-ambassador-crown-v03.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 86.2278,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 515,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 48,
+          "alpha_bbox": [
+            119,
+            137,
+            406,
+            439
+          ],
+          "alpha_ge8_bbox": [
+            119,
+            137,
+            406,
+            439
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "ed17037ec0dc396ce207fae0673a2d41aa1d401f6d47633e7f070a5c1728850a",
+          "rgba_sha256": "6544532a9d41f593b98a342e4e8101d6733cd75d753cd06960573b112b023420",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "08-skin-ambassador-crown/skin-ambassador-crown-v04.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 86.7077,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 527,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 68,
+          "alpha_bbox": [
+            119,
+            137,
+            402,
+            432
+          ],
+          "alpha_ge8_bbox": [
+            119,
+            137,
+            402,
+            432
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "1db0131d17ee154ebb28d7681e01301dadca4880bc9bbf252a106f76718f86d0",
+          "rgba_sha256": "1771a32636a26cb76bdfc3d4a996b8531191e909fec678a92cdf6e134ac58716",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "08-skin-ambassador-crown/skin-ambassador-crown-v05.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 86.3338,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 498,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 100,
+          "alpha_bbox": [
+            118,
+            127,
+            406,
+            430
+          ],
+          "alpha_ge8_bbox": [
+            118,
+            127,
+            406,
+            430
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "1e9622682c187180726216689026226cc04c05dade2225643e28f82e269eb460",
+          "rgba_sha256": "e897cee4ba0c181614834e4d84da05ad4f6f5cedd278738bff056346cc51947b",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "08-skin-ambassador-crown/skin-ambassador-crown-v06.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 85.9901,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 468,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 147,
+          "alpha_bbox": [
+            118,
+            129,
+            407,
+            431
+          ],
+          "alpha_ge8_bbox": [
+            118,
+            129,
+            407,
+            431
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "668295c5867a36ddee48d12779e6b4a79aa363b6996273e59a4e65c3189d317f",
+          "rgba_sha256": "737641591d48e072d2298dfded884a84e9c20f387344b99c13c26cf94435131c",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "08-skin-ambassador-crown/skin-ambassador-crown-v07.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 86.5635,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 604,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 104,
+          "alpha_bbox": [
+            120,
+            132,
+            406,
+            431
+          ],
+          "alpha_ge8_bbox": [
+            120,
+            132,
+            406,
+            431
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "2e34a042867bb942f553c6f509d5e131a5a53351c124d54dc7d5cfac8cde2b3f",
+          "rgba_sha256": "9c0af23d5bbcb30fcd66603c8f3ab0a0c070763bcfc023b170c8ddacf59d78a9",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "08-skin-ambassador-crown/skin-ambassador-crown-v08.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 86.4094,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 534,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 118,
+          "alpha_bbox": [
+            118,
+            125,
+            405,
+            430
+          ],
+          "alpha_ge8_bbox": [
+            118,
+            125,
+            405,
+            430
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "672883c81e82eca22a83b3327197d4ec8684bc4dbec4d8fd26c438ffd646ce2a",
+          "rgba_sha256": "20119c386c25d9c46ac92b41f8b5a41318079343c92b6f59a984b2b9338dbab0",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "08-skin-ambassador-crown/skin-ambassador-crown-v09.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 86.8038,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 612,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 19,
+          "alpha_bbox": [
+            118,
+            131,
+            405,
+            431
+          ],
+          "alpha_ge8_bbox": [
+            118,
+            131,
+            405,
+            431
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "a6d6df8357df3b8dd4afd4e722be83ae0d849a6983454450fd3b3a8a18da61fe",
+          "rgba_sha256": "f00b11553246babc2c8cc33022bd4a301f199fc449dc74a3bf249aa64d42c50b",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        },
+        {
+          "file": "08-skin-ambassador-crown/skin-ambassador-crown-v10.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "transparent_percent": 85.3535,
+          "tiny_alpha_pixels": 0,
+          "near_transparent_pixels": 0,
+          "low_alpha_30_120_pixels": 542,
+          "top_keepout_alpha_pixels": 0,
+          "face_region_alpha_pixels": 187,
+          "alpha_bbox": [
+            118,
+            126,
+            405,
+            439
+          ],
+          "alpha_ge8_bbox": [
+            118,
+            126,
+            405,
+            439
+          ],
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "sha256": "bf34ef05bf12a9a9f3363727fe4f0115f3ef1d65642db9b60dbae9ce3d79a0ec",
+          "rgba_sha256": "8b43373552403901fd995ce50a72251f467e2dfec3919c2774a5841832d96bd6",
+          "technical_pass": true,
+          "warnings": [
+            "Opaque pixels inside face region; visual review required"
+          ],
+          "visual_review_required": true,
+          "pale_semi_transparent_pixels": 0
+        }
+      ]
+    }
+  ],
+  "duplicate_files": [],
+  "duplicate_pixels": [],
+  "total_assets": 80,
+  "technical_failures": 0,
+  "limitations": [
+    "Technical checks do not establish visual alignment or meaningful variation.",
+    "Composites use the existing base template, not all five evolution levels."
+  ]
+}

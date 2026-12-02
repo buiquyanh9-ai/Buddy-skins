@@ -1,0 +1,8 @@
+{
+  "name": "skin-newbie-lanyard-v04.png",
+  "variant": "white green raglan polo with leaf badge clip",
+  "prompt": "Use case: stylized-concept. Make ONE distinct high-detail cute3D CLOTHING-ONLY transparent PNG variant. Input is an existing CLOTHING-ONLY overlay. Preserve EXACT canvas, accessory position, scale, sleeve pose, empty spaces and silhouette alignment. Change its design to: white green raglan polo with leaf badge clip. Green and white employee polo shirt over torso x158..372 y306..426, asymmetric sleeve for raised left arm x125..177 y265..321 and lowered right arm x365..399 y321..385. Lanyard badge on chest. Do not cover face or feet.. Coordinates are normalized512x512, scale proportionally for larger output. Do NOT recenter, enlarge or move this overlay. The mascot is NOT to be drawn. No head, hooded green body, skin, cream face, hands, feet, sprout, mannequin, background, ground, text or watermarks. True clean transparent alpha. Soft rounded toy3D style, fabric weave, refined stitches, upper-left diffuse lighting. Front facing. Neck collar must remain below face: y300 or lower, not raised. Badge has simple leaf/person icon and 2 bars, no letters. Keep raised left sleeve and lowered right sleeve exactly as reference. Vary lanyard shape, ID holder shape and collar detailing tastefully.",
+  "source": "C:\\Users\\Gigabyte\\.codex\\generated_images\\01a23630-f439-75d0-b246-fe2c6b2b70ac\\exec-3830e587-0e43-4847-9ab7-5a8adc6b8fe6.png",
+  "reference": "C:/VISUAL/AI BuildPhase/Buddy skins/skins_output/02-skin-newbie-lanyard/skin-newbie-lanyard-v01.png",
+  "status": "awaiting-Claude-review"
+}

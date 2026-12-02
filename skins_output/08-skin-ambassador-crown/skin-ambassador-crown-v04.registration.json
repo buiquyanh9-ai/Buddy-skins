@@ -1,0 +1,43 @@
+{
+  "source": "Buddy skins\\skins_output\\08-skin-ambassador-crown\\skin-ambassador-crown-v04.png",
+  "archive": "C:\\VISUAL\\AI BuildPhase\\Buddy skins\\skins_output\\_template\\unaligned\\skin-ambassador-crown-v04-before-registration.png",
+  "kind": "crown",
+  "operations": [
+    {
+      "crop": [
+        0,
+        0,
+        512,
+        240
+      ],
+      "bbox": [
+        173,
+        98,
+        339,
+        170
+      ],
+      "destination": [
+        184,
+        137,
+        285,
+        177
+      ]
+    },
+    {
+      "crop": [
+        0,
+        240,
+        512,
+        512
+      ],
+      "bbox": [
+        119,
+        18,
+        402,
+        192
+      ],
+      "destination": null
+    }
+  ],
+  "status": "awaiting visual re-review"
+}

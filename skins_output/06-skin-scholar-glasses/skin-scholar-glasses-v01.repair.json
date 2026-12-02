@@ -1,0 +1,5 @@
+{
+  "source": "C:\\Users\\Gigabyte\\.codex\\generated_images\\01a23630-f439-75d0-b246-fe2c6b2b70ac\\exec-e715f354-15ed-499d-a116-897bc34c7ab1.png",
+  "prompt": "Image1 is target transparent glasses/notebook overlay. Image2 is character ALIGNMENT GUIDE ONLY. Reposition and resize ONLY accessories to match eyes and body of image2, no character output. Eyeglasses current too high and left: put left lens center at normalized512(240,235), right at(315,247), each radius24; lenses clear transparent without any eyes or face. Bridge aligned diagonally subtly like eyes. Notebook currently too large and low: shrink book to50x60px at x341..391 y355..415. Shoulder strap must run below face: starts x177 y312 curves to book top right around350,360; never from glasses or across cheek. Keep gold wire rims, purple cloth book, gold leaf clasp, fine stitching. Output only glasses, strap, notebook. No face, eyes, body, hands, feet or leaf from guide. Preserve full square canvas framing.",
+  "method": "built-in image_gen alignment edit"
+}

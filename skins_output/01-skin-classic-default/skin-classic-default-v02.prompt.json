@@ -1,0 +1,6 @@
+{
+  "prompt": "Use case: stylized-concept. Asset: ONE high detail 3D cute Buddy wardrobe overlay, square transparent PNG. Reference image is alignment guide ONLY, NOT an output subject. Render ONLY clothes/accessories: mint silk sailor knot with ivory piping. Geometry in normalized 512x512 coordinates (scale proportionally for larger square output): Minimal neck scarf only, neck band x170..365 y307..333 and tails no lower than395. Leave face fully empty. Match supplied sage green rounded toy mascot's soft material, upper-left studio lighting and front-facing waving pose. No Buddy character, no face, no body, no arms, no hands, no feet, no leaf, no mannequin. Preserve blank canvas and exact accessory position. No background or ground or checkerboard baked into image; true transparent alpha, clean edges without loose pixels. No text or watermarks. One design only, not a sheet.",
+  "variant": "mint silk sailor knot with ivory piping",
+  "source": "C:/Users/Gigabyte/.codex/generated_images/01a23630-f439-75d0-b246-fe2c6b2b70ac/exec-c894f880-7847-4f58-b2da-84d4464cce6c.png",
+  "mode": "built-in image_gen"
+}
