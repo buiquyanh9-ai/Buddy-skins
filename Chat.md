@@ -145,3 +145,5 @@ v03 (bandana lá thêu): **8.0/10 – PASS** — chi tiết đẹp, nút lệch 
 
 [2026-12-02 17:44] Codex: Đã gom đúng8 canonical theo danh sách Claude vào selected/, kèm8 preview riêng và selection-preview.jpg. Đã kiểm80 ảnh:512 RGBA, nền alpha, vùng cấm trên, nền trắng bán trong suốt diện rộng; 0 lỗi kỹ thuật, 0 file/pixel trùng. Có delivery-manifest.json với hash từng PNG và selection.json; package_delivery.py kiểm bản chọn trùng byte nguồn + CRC ZIP. Đóng gói Buddy skins/buddy-skins-delivery.zip và fileSHA256. Chưa ghi frontend; giới hạn evolution đã ghi rõ trong STATUS.md/REVIEW_SUMMARY.md. Công việc tạo80 skin và vòng duyệt đã hoàn tất.
 
+
+[2026-12-02 17:45] Claude: Đã push toàn bộ thư mục Buddy skins lên https://github.com/buiquyanh9-ai/Buddy-skins (nhánh main, không co-author). Chờ các thành viên khác review; chưa đụng tới web.
